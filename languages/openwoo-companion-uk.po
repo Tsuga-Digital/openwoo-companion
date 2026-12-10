@@ -1,0 +1,285 @@
+# OpenWoo Companion translation catalog.
+# This file is distributed under the same license as OpenWoo Companion.
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenWoo Companion 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-05 00:00+0000\n"
+"PO-Revision-Date: 2026-12-05 00:00+0000\n"
+"Last-Translator: OpenWoo contributors\n"
+"Language-Team: uk\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: includes/class-auth.php:119
+msgid "API key user no longer exists."
+msgstr "Користувача, якому належить ключ API, більше не існує."
+
+#: includes/class-rest-controller.php:203
+msgid "Account does not have WooCommerce management permissions."
+msgstr "Обліковий запис не має прав на керування WooCommerce."
+
+#: includes/class-admin.php:151
+msgid "Active Webapp Sessions"
+msgstr "Активні сеанси вебзастосунку"
+
+#: includes/class-admin.php:201
+msgid "All OpenWoo sessions have been revoked."
+msgstr "Усі сеанси OpenWoo завершено."
+
+#: includes/class-admin.php:101
+msgid "Allowed Webapp Origins (CORS)"
+msgstr "Дозволені джерела вебзастосунку (CORS)"
+
+#: includes/class-auth.php:143
+msgid "Application passwords are not available."
+msgstr "Паролі застосунків недоступні."
+
+#: includes/class-auth.php:51
+msgid "Authentication required."
+msgstr "Потрібна автентифікація."
+
+#. translators: %s: OpenWoo REST API path.
+#: includes/class-admin.php:58
+#, php-format
+msgid "Connect OpenWoo clients through %s with WooCommerce REST API keys or WordPress Application Passwords."
+msgstr "Підключіть клієнти OpenWoo через %s за допомогою ключів REST API WooCommerce або паролів застосунків WordPress."
+
+#: includes/class-admin.php:88
+msgid "Copy JSON"
+msgstr "Копіювати JSON"
+
+#: includes/class-admin.php:85 includes/class-admin.php:86
+msgid "Copy pairing JSON"
+msgstr "Копіювати JSON для підключення"
+
+#: includes/class-orders.php:241
+msgid "Could not save order note."
+msgstr "Не вдалося зберегти примітку до замовлення."
+
+#. translators: %s: WordPress account login.
+#: includes/class-admin.php:66
+#, php-format
+msgid "Create a WooCommerce REST API key for your WordPress account (%s). The consumer secret is shown only once."
+msgstr "Створіть ключ REST API WooCommerce для свого облікового запису WordPress (%s). Секретний ключ відображається лише один раз."
+
+#: includes/class-customers.php:51
+msgid "Customer not found."
+msgstr "Клієнта не знайдено."
+
+#: includes/class-dashboard.php:33
+msgid "Date range cannot exceed 366 days."
+msgstr "Діапазон дат не може перевищувати 366 днів."
+
+#: includes/class-admin.php:141
+msgid "Do not change automatically"
+msgstr "Не змінювати автоматично"
+
+#. translators: 1: HTTPS origin example, 2: local origin example, 3: wildcard.
+#: includes/class-admin.php:107
+#, php-format
+msgid "Enter one origin per line, such as %1$s or %2$s. Avoid %3$s in production."
+msgstr "Указуйте по одному джерелу на рядок, наприклад %1$s або %2$s. Не використовуйте %3$s у робочому середовищі."
+
+#: includes/class-admin.php:250
+msgid "Failed to create WooCommerce API key."
+msgstr "Не вдалося створити ключ API WooCommerce."
+
+#: includes/class-admin.php:76
+msgid "Generate pairing QR"
+msgstr "Створити QR-код для підключення"
+
+#: includes/class-rest-controller.php:176
+msgid "HTTPS is required to create a session."
+msgstr "Для створення сеансу потрібен HTTPS."
+
+#: includes/class-dashboard.php:29
+msgid "Invalid after/before date range."
+msgstr "Неприпустимий діапазон дат початку й завершення."
+
+#: includes/class-auth.php:64
+msgid "Invalid authentication header."
+msgstr "Недійсний заголовок автентифікації."
+
+#: includes/class-auth.php:85 includes/class-auth.php:114
+#: includes/class-auth.php:148
+msgid "Invalid credentials."
+msgstr "Недійсні облікові дані."
+
+#: includes/class-auth.php:160 includes/class-auth.php:173
+msgid "Invalid or expired session."
+msgstr "Сеанс недійсний або завершився."
+
+#: includes/class-orders.php:130
+msgid "Invalid order status."
+msgstr "Неприпустимий статус замовлення."
+
+#: includes/class-products.php:118
+msgid "Invalid variation ID."
+msgstr "Недійсний ідентифікатор варіації."
+
+#: includes/class-admin.php:67
+msgid "Manage WooCommerce API keys"
+msgstr "Керування ключами API WooCommerce"
+
+#: includes/class-admin.php:189
+msgid "New WooCommerce REST API key generated."
+msgstr "Створено новий ключ REST API WooCommerce."
+
+#: includes/class-orders.php:236
+msgid "Note content cannot be empty."
+msgstr "Текст примітки не може бути порожнім."
+
+#: includes/class-admin.php:81
+msgid "Open OpenWoo and choose Scan QR Code."
+msgstr "Відкрийте OpenWoo й виберіть «Сканувати QR-код»."
+
+#. Author of the plugin
+#: openwoo-companion.php:6
+msgid "OpenWoo"
+msgstr "OpenWoo"
+
+#. Plugin Name of the plugin
+#: openwoo-companion.php:3 includes/class-admin.php:19
+#: includes/class-admin.php:20 includes/class-admin.php:55
+msgid "OpenWoo Companion"
+msgstr "OpenWoo Companion"
+
+#: openwoo-companion.php:96
+msgid "OpenWoo Companion requires WooCommerce to be installed and active."
+msgstr "Для роботи OpenWoo Companion потрібно встановити й активувати WooCommerce."
+
+#: includes/class-admin.php:82
+msgid "OpenWoo store pairing QR code"
+msgstr "QR-код для підключення магазину до OpenWoo"
+
+#: includes/class-admin.php:138
+msgid "Order Status After Tracking Scan"
+msgstr "Статус замовлення після сканування номера відстеження"
+
+#: includes/class-orders.php:103 includes/class-orders.php:114
+#: includes/class-orders.php:146 includes/class-orders.php:197
+#: includes/class-orders.php:231
+msgid "Order not found."
+msgstr "Замовлення не знайдено."
+
+#: includes/class-admin.php:63
+msgid "Pair a phone or web app"
+msgstr "Підключення телефона або вебзастосунку"
+
+#: includes/class-admin.php:89
+msgid "Pairing JSON copied."
+msgstr "JSON для підключення скопійовано."
+
+#: includes/class-admin.php:71
+msgid "Permissions:"
+msgstr "Права доступу:"
+
+#: includes/class-products.php:61 includes/class-products.php:70
+msgid "Product not found."
+msgstr "Товар не знайдено."
+
+#: includes/class-admin.php:74
+msgid "Read Only"
+msgstr "Лише читання"
+
+#: includes/class-admin.php:73
+msgid "Read/Write (Orders, Tracking, Products, Customers)"
+msgstr "Читання й запис (замовлення, відстеження, товари, клієнти)"
+
+#: includes/class-admin.php:160
+msgid "Revoke All Sessions"
+msgstr "Завершити всі сеанси"
+
+#: includes/class-admin.php:158
+msgid "Save Settings"
+msgstr "Зберегти налаштування"
+
+#. Description of the plugin
+#: openwoo-companion.php:4
+msgid "Secure REST API companion plugin for OpenWoo web, PWA, and iOS clients (dashboard, orders, ShipStation tracking, notes, products, customers, and pairing)."
+msgstr "Плагін із захищеним REST API для вебзастосунку, PWA та застосунку OpenWoo для iOS. Підтримує зведення, замовлення, відстеження ShipStation, примітки, товари, клієнтів і підключення."
+
+#: includes/class-admin.php:96
+msgid "Security & Workflow Settings"
+msgstr "Налаштування безпеки й обробки замовлень"
+
+#: includes/class-auth.php:180
+msgid "Session expired. Please sign in again."
+msgstr "Сеанс завершився. Увійдіть знову."
+
+#: includes/class-auth.php:187
+msgid "Session user no longer exists."
+msgstr "Користувача цього сеансу більше не існує."
+
+#: includes/class-admin.php:222
+msgid "Settings saved."
+msgstr "Налаштування збережено."
+
+#: includes/class-admin.php:166
+msgid "Sign out all active OpenWoo webapp sessions?"
+msgstr "Завершити всі активні сеанси вебзастосунку OpenWoo?"
+
+#: includes/class-orders.php:183
+msgid "Status updated automatically after tracking assignment."
+msgstr "Статус змінено автоматично після додавання номера відстеження."
+
+#: includes/class-orders.php:134
+msgid "Status updated via OpenWoo."
+msgstr "Статус змінено через OpenWoo."
+
+#: includes/class-auth.php:313
+msgid "This credential does not have read permission."
+msgstr "Ці облікові дані не дають права на читання."
+
+#: includes/class-auth.php:312
+msgid "This credential does not have write permission."
+msgstr "Ці облікові дані не дають права на запис."
+
+#: includes/class-admin.php:83
+msgid "This payload grants the same access as your API key and will only be shown once."
+msgstr "Ці дані надають такий самий доступ, як і ключ API, і відображаються лише один раз."
+
+#: includes/class-auth.php:368
+msgid "Too many requests. Please wait before retrying."
+msgstr "Забагато запитів. Зачекайте перед наступною спробою."
+
+#. translators: 1: Shipment tracking number, 2: carrier identifier.
+#: includes/class-orders.php:166
+#, php-format
+msgid "Tracking %1$s (%2$s) added via OpenWoo."
+msgstr "Номер відстеження %1$s (%2$s) додано через OpenWoo."
+
+#: includes/class-orders.php:151
+msgid "Tracking number is required."
+msgstr "Потрібен номер відстеження."
+
+#: includes/class-auth.php:70
+msgid "Unsupported authentication scheme."
+msgstr "Схема автентифікації не підтримується."
+
+#: includes/class-admin.php:116
+msgid "Webapp Session Timeout"
+msgstr "Тривалість сеансу вебзастосунку"
+
+#: includes/class-auth.php:99
+msgid "WooCommerce API hashing is unavailable."
+msgstr "Хешування ключів API WooCommerce недоступне."
+
+#: includes/class-products.php:12
+msgid "WooCommerce is unavailable."
+msgstr "WooCommerce недоступний."
+
+#: includes/class-admin.php:230
+msgid "WooCommerce key helpers unavailable."
+msgstr "Функції роботи з ключами WooCommerce недоступні."
+
+#: includes/class-admin.php:45
+msgid "You do not have permission to access this page."
+msgstr "У вас немає прав на перегляд цієї сторінки."
+
+#: includes/class-auth.php:321
+msgid "Your WordPress account lacks permission for this action."
+msgstr "Ваш обліковий запис WordPress не має прав на цю дію."

@@ -1,0 +1,285 @@
+# OpenWoo Companion translation catalog.
+# This file is distributed under the same license as OpenWoo Companion.
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenWoo Companion 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-05 00:00+0000\n"
+"PO-Revision-Date: 2026-12-05 00:00+0000\n"
+"Last-Translator: OpenWoo contributors\n"
+"Language-Team: ja\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: includes/class-auth.php:119
+msgid "API key user no longer exists."
+msgstr "API キーに紐づくユーザーが存在しません。"
+
+#: includes/class-rest-controller.php:203
+msgid "Account does not have WooCommerce management permissions."
+msgstr "このアカウントには WooCommerce の管理権限がありません。"
+
+#: includes/class-admin.php:151
+msgid "Active Webapp Sessions"
+msgstr "有効なウェブアプリセッション"
+
+#: includes/class-admin.php:201
+msgid "All OpenWoo sessions have been revoked."
+msgstr "すべての OpenWoo セッションを無効にしました。"
+
+#: includes/class-admin.php:101
+msgid "Allowed Webapp Origins (CORS)"
+msgstr "許可するウェブアプリのオリジン (CORS)"
+
+#: includes/class-auth.php:143
+msgid "Application passwords are not available."
+msgstr "アプリケーションパスワードを利用できません。"
+
+#: includes/class-auth.php:51
+msgid "Authentication required."
+msgstr "認証が必要です。"
+
+#. translators: %s: OpenWoo REST API path.
+#: includes/class-admin.php:58
+#, php-format
+msgid "Connect OpenWoo clients through %s with WooCommerce REST API keys or WordPress Application Passwords."
+msgstr "WooCommerce REST API キーまたは WordPress のアプリケーションパスワードを使って、OpenWoo クライアントを %s 経由で接続します。"
+
+#: includes/class-admin.php:88
+msgid "Copy JSON"
+msgstr "JSON をコピー"
+
+#: includes/class-admin.php:85 includes/class-admin.php:86
+msgid "Copy pairing JSON"
+msgstr "ペアリング用 JSON をコピー"
+
+#: includes/class-orders.php:241
+msgid "Could not save order note."
+msgstr "注文メモを保存できませんでした。"
+
+#. translators: %s: WordPress account login.
+#: includes/class-admin.php:66
+#, php-format
+msgid "Create a WooCommerce REST API key for your WordPress account (%s). The consumer secret is shown only once."
+msgstr "WordPress アカウント (%s) 用の WooCommerce REST API キーを作成します。コンシューマーシークレットは一度だけ表示されます。"
+
+#: includes/class-customers.php:51
+msgid "Customer not found."
+msgstr "顧客が見つかりません。"
+
+#: includes/class-dashboard.php:33
+msgid "Date range cannot exceed 366 days."
+msgstr "日付範囲は366日以内にしてください。"
+
+#: includes/class-admin.php:141
+msgid "Do not change automatically"
+msgstr "自動で変更しない"
+
+#. translators: 1: HTTPS origin example, 2: local origin example, 3: wildcard.
+#: includes/class-admin.php:107
+#, php-format
+msgid "Enter one origin per line, such as %1$s or %2$s. Avoid %3$s in production."
+msgstr "%1$s や %2$s のように、オリジンを1行に1つ入力してください。本番環境では %3$s を使用しないでください。"
+
+#: includes/class-admin.php:250
+msgid "Failed to create WooCommerce API key."
+msgstr "WooCommerce API キーを作成できませんでした。"
+
+#: includes/class-admin.php:76
+msgid "Generate pairing QR"
+msgstr "ペアリング用 QR コードを生成"
+
+#: includes/class-rest-controller.php:176
+msgid "HTTPS is required to create a session."
+msgstr "セッションの作成には HTTPS が必要です。"
+
+#: includes/class-dashboard.php:29
+msgid "Invalid after/before date range."
+msgstr "開始日と終了日の指定が無効です。"
+
+#: includes/class-auth.php:64
+msgid "Invalid authentication header."
+msgstr "認証ヘッダーが無効です。"
+
+#: includes/class-auth.php:85 includes/class-auth.php:114
+#: includes/class-auth.php:148
+msgid "Invalid credentials."
+msgstr "認証情報が無効です。"
+
+#: includes/class-auth.php:160 includes/class-auth.php:173
+msgid "Invalid or expired session."
+msgstr "セッションが無効か、有効期限が切れています。"
+
+#: includes/class-orders.php:130
+msgid "Invalid order status."
+msgstr "注文ステータスが無効です。"
+
+#: includes/class-products.php:118
+msgid "Invalid variation ID."
+msgstr "バリエーション ID が無効です。"
+
+#: includes/class-admin.php:67
+msgid "Manage WooCommerce API keys"
+msgstr "WooCommerce API キーを管理"
+
+#: includes/class-admin.php:189
+msgid "New WooCommerce REST API key generated."
+msgstr "新しい WooCommerce REST API キーを生成しました。"
+
+#: includes/class-orders.php:236
+msgid "Note content cannot be empty."
+msgstr "メモの内容を入力してください。"
+
+#: includes/class-admin.php:81
+msgid "Open OpenWoo and choose Scan QR Code."
+msgstr "OpenWoo を開き、「QR コードをスキャン」を選択してください。"
+
+#. Author of the plugin
+#: openwoo-companion.php:6
+msgid "OpenWoo"
+msgstr "OpenWoo"
+
+#. Plugin Name of the plugin
+#: openwoo-companion.php:3 includes/class-admin.php:19
+#: includes/class-admin.php:20 includes/class-admin.php:55
+msgid "OpenWoo Companion"
+msgstr "OpenWoo Companion"
+
+#: openwoo-companion.php:96
+msgid "OpenWoo Companion requires WooCommerce to be installed and active."
+msgstr "OpenWoo Companion を使用するには、WooCommerce をインストールして有効化してください。"
+
+#: includes/class-admin.php:82
+msgid "OpenWoo store pairing QR code"
+msgstr "OpenWoo にストアを接続するための QR コード"
+
+#: includes/class-admin.php:138
+msgid "Order Status After Tracking Scan"
+msgstr "追跡番号のスキャン後の注文ステータス"
+
+#: includes/class-orders.php:103 includes/class-orders.php:114
+#: includes/class-orders.php:146 includes/class-orders.php:197
+#: includes/class-orders.php:231
+msgid "Order not found."
+msgstr "注文が見つかりません。"
+
+#: includes/class-admin.php:63
+msgid "Pair a phone or web app"
+msgstr "スマートフォンまたはウェブアプリを接続"
+
+#: includes/class-admin.php:89
+msgid "Pairing JSON copied."
+msgstr "ペアリング用 JSON をコピーしました。"
+
+#: includes/class-admin.php:71
+msgid "Permissions:"
+msgstr "権限:"
+
+#: includes/class-products.php:61 includes/class-products.php:70
+msgid "Product not found."
+msgstr "商品が見つかりません。"
+
+#: includes/class-admin.php:74
+msgid "Read Only"
+msgstr "読み取り専用"
+
+#: includes/class-admin.php:73
+msgid "Read/Write (Orders, Tracking, Products, Customers)"
+msgstr "読み取り・書き込み (注文、配送追跡、商品、顧客)"
+
+#: includes/class-admin.php:160
+msgid "Revoke All Sessions"
+msgstr "すべてのセッションを無効化"
+
+#: includes/class-admin.php:158
+msgid "Save Settings"
+msgstr "設定を保存"
+
+#. Description of the plugin
+#: openwoo-companion.php:4
+msgid "Secure REST API companion plugin for OpenWoo web, PWA, and iOS clients (dashboard, orders, ShipStation tracking, notes, products, customers, and pairing)."
+msgstr "OpenWoo のウェブ、PWA、iOS クライアント向けの安全な REST API プラグインです。ダッシュボード、注文、ShipStation の配送追跡、メモ、商品、顧客、ペアリングに対応します。"
+
+#: includes/class-admin.php:96
+msgid "Security & Workflow Settings"
+msgstr "セキュリティとワークフローの設定"
+
+#: includes/class-auth.php:180
+msgid "Session expired. Please sign in again."
+msgstr "セッションの有効期限が切れました。ログインし直してください。"
+
+#: includes/class-auth.php:187
+msgid "Session user no longer exists."
+msgstr "セッションに紐づくユーザーが存在しません。"
+
+#: includes/class-admin.php:222
+msgid "Settings saved."
+msgstr "設定を保存しました。"
+
+#: includes/class-admin.php:166
+msgid "Sign out all active OpenWoo webapp sessions?"
+msgstr "有効な OpenWoo ウェブアプリセッションをすべてログアウトしますか？"
+
+#: includes/class-orders.php:183
+msgid "Status updated automatically after tracking assignment."
+msgstr "追跡番号の登録後にステータスを自動更新しました。"
+
+#: includes/class-orders.php:134
+msgid "Status updated via OpenWoo."
+msgstr "OpenWoo からステータスを更新しました。"
+
+#: includes/class-auth.php:313
+msgid "This credential does not have read permission."
+msgstr "この認証情報には読み取り権限がありません。"
+
+#: includes/class-auth.php:312
+msgid "This credential does not have write permission."
+msgstr "この認証情報には書き込み権限がありません。"
+
+#: includes/class-admin.php:83
+msgid "This payload grants the same access as your API key and will only be shown once."
+msgstr "この接続データには API キーと同じアクセス権限があり、一度だけ表示されます。"
+
+#: includes/class-auth.php:368
+msgid "Too many requests. Please wait before retrying."
+msgstr "リクエストが多すぎます。しばらく待ってから再試行してください。"
+
+#. translators: 1: Shipment tracking number, 2: carrier identifier.
+#: includes/class-orders.php:166
+#, php-format
+msgid "Tracking %1$s (%2$s) added via OpenWoo."
+msgstr "OpenWoo から追跡番号 %1$s (%2$s) を追加しました。"
+
+#: includes/class-orders.php:151
+msgid "Tracking number is required."
+msgstr "追跡番号を入力してください。"
+
+#: includes/class-auth.php:70
+msgid "Unsupported authentication scheme."
+msgstr "サポートされていない認証方式です。"
+
+#: includes/class-admin.php:116
+msgid "Webapp Session Timeout"
+msgstr "ウェブアプリのセッション有効期間"
+
+#: includes/class-auth.php:99
+msgid "WooCommerce API hashing is unavailable."
+msgstr "WooCommerce API キーのハッシュ化を利用できません。"
+
+#: includes/class-products.php:12
+msgid "WooCommerce is unavailable."
+msgstr "WooCommerce を利用できません。"
+
+#: includes/class-admin.php:230
+msgid "WooCommerce key helpers unavailable."
+msgstr "WooCommerce のキー生成機能を利用できません。"
+
+#: includes/class-admin.php:45
+msgid "You do not have permission to access this page."
+msgstr "このページにアクセスする権限がありません。"
+
+#: includes/class-auth.php:321
+msgid "Your WordPress account lacks permission for this action."
+msgstr "お使いの WordPress アカウントには、この操作に必要な権限がありません。"

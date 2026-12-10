@@ -1,0 +1,285 @@
+# OpenWoo Companion translation catalog.
+# This file is distributed under the same license as OpenWoo Companion.
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenWoo Companion 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-05 00:00+0000\n"
+"PO-Revision-Date: 2026-12-05 00:00+0000\n"
+"Last-Translator: OpenWoo contributors\n"
+"Language-Team: th\n"
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: includes/class-auth.php:119
+msgid "API key user no longer exists."
+msgstr "ไม่พบบัญชีผู้ใช้ที่ผูกกับคีย์ API แล้ว"
+
+#: includes/class-rest-controller.php:203
+msgid "Account does not have WooCommerce management permissions."
+msgstr "บัญชีนี้ไม่มีสิทธิ์จัดการ WooCommerce"
+
+#: includes/class-admin.php:151
+msgid "Active Webapp Sessions"
+msgstr "เซสชันเว็บแอปที่ใช้งานอยู่"
+
+#: includes/class-admin.php:201
+msgid "All OpenWoo sessions have been revoked."
+msgstr "เพิกถอนเซสชัน OpenWoo ทั้งหมดแล้ว"
+
+#: includes/class-admin.php:101
+msgid "Allowed Webapp Origins (CORS)"
+msgstr "ต้นทางเว็บแอปที่อนุญาต (CORS)"
+
+#: includes/class-auth.php:143
+msgid "Application passwords are not available."
+msgstr "ไม่สามารถใช้รหัสผ่านแอปพลิเคชันได้"
+
+#: includes/class-auth.php:51
+msgid "Authentication required."
+msgstr "ต้องยืนยันตัวตน"
+
+#. translators: %s: OpenWoo REST API path.
+#: includes/class-admin.php:58
+#, php-format
+msgid "Connect OpenWoo clients through %s with WooCommerce REST API keys or WordPress Application Passwords."
+msgstr "เชื่อมต่อแอป OpenWoo ผ่าน %s ด้วยคีย์ WooCommerce REST API หรือรหัสผ่านแอปพลิเคชัน WordPress"
+
+#: includes/class-admin.php:88
+msgid "Copy JSON"
+msgstr "คัดลอก JSON"
+
+#: includes/class-admin.php:85 includes/class-admin.php:86
+msgid "Copy pairing JSON"
+msgstr "คัดลอก JSON สำหรับการเชื่อมต่อ"
+
+#: includes/class-orders.php:241
+msgid "Could not save order note."
+msgstr "บันทึกหมายเหตุคำสั่งซื้อไม่ได้"
+
+#. translators: %s: WordPress account login.
+#: includes/class-admin.php:66
+#, php-format
+msgid "Create a WooCommerce REST API key for your WordPress account (%s). The consumer secret is shown only once."
+msgstr "สร้างคีย์ WooCommerce REST API สำหรับบัญชี WordPress ของคุณ (%s) คีย์ลับจะแสดงเพียงครั้งเดียว"
+
+#: includes/class-customers.php:51
+msgid "Customer not found."
+msgstr "ไม่พบลูกค้า"
+
+#: includes/class-dashboard.php:33
+msgid "Date range cannot exceed 366 days."
+msgstr "ช่วงวันที่ต้องไม่เกิน 366 วัน"
+
+#: includes/class-admin.php:141
+msgid "Do not change automatically"
+msgstr "ไม่เปลี่ยนโดยอัตโนมัติ"
+
+#. translators: 1: HTTPS origin example, 2: local origin example, 3: wildcard.
+#: includes/class-admin.php:107
+#, php-format
+msgid "Enter one origin per line, such as %1$s or %2$s. Avoid %3$s in production."
+msgstr "กรอกต้นทางหนึ่งรายการต่อบรรทัด เช่น %1$s หรือ %2$s หลีกเลี่ยงการใช้ %3$s ในระบบจริง"
+
+#: includes/class-admin.php:250
+msgid "Failed to create WooCommerce API key."
+msgstr "สร้างคีย์ API ของ WooCommerce ไม่ได้"
+
+#: includes/class-admin.php:76
+msgid "Generate pairing QR"
+msgstr "สร้างรหัส QR สำหรับการเชื่อมต่อ"
+
+#: includes/class-rest-controller.php:176
+msgid "HTTPS is required to create a session."
+msgstr "ต้องใช้ HTTPS เพื่อสร้างเซสชัน"
+
+#: includes/class-dashboard.php:29
+msgid "Invalid after/before date range."
+msgstr "ช่วงวันที่เริ่มต้นและสิ้นสุดไม่ถูกต้อง"
+
+#: includes/class-auth.php:64
+msgid "Invalid authentication header."
+msgstr "ส่วนหัวสำหรับยืนยันตัวตนไม่ถูกต้อง"
+
+#: includes/class-auth.php:85 includes/class-auth.php:114
+#: includes/class-auth.php:148
+msgid "Invalid credentials."
+msgstr "ข้อมูลยืนยันตัวตนไม่ถูกต้อง"
+
+#: includes/class-auth.php:160 includes/class-auth.php:173
+msgid "Invalid or expired session."
+msgstr "เซสชันไม่ถูกต้องหรือหมดอายุ"
+
+#: includes/class-orders.php:130
+msgid "Invalid order status."
+msgstr "สถานะคำสั่งซื้อไม่ถูกต้อง"
+
+#: includes/class-products.php:118
+msgid "Invalid variation ID."
+msgstr "รหัสตัวเลือกสินค้าไม่ถูกต้อง"
+
+#: includes/class-admin.php:67
+msgid "Manage WooCommerce API keys"
+msgstr "จัดการคีย์ API ของ WooCommerce"
+
+#: includes/class-admin.php:189
+msgid "New WooCommerce REST API key generated."
+msgstr "สร้างคีย์ WooCommerce REST API ใหม่แล้ว"
+
+#: includes/class-orders.php:236
+msgid "Note content cannot be empty."
+msgstr "โปรดกรอกข้อความในหมายเหตุ"
+
+#: includes/class-admin.php:81
+msgid "Open OpenWoo and choose Scan QR Code."
+msgstr "เปิด OpenWoo แล้วเลือก «สแกนรหัส QR»"
+
+#. Author of the plugin
+#: openwoo-companion.php:6
+msgid "OpenWoo"
+msgstr "OpenWoo"
+
+#. Plugin Name of the plugin
+#: openwoo-companion.php:3 includes/class-admin.php:19
+#: includes/class-admin.php:20 includes/class-admin.php:55
+msgid "OpenWoo Companion"
+msgstr "OpenWoo Companion"
+
+#: openwoo-companion.php:96
+msgid "OpenWoo Companion requires WooCommerce to be installed and active."
+msgstr "ต้องติดตั้งและเปิดใช้ WooCommerce เพื่อใช้งาน OpenWoo Companion"
+
+#: includes/class-admin.php:82
+msgid "OpenWoo store pairing QR code"
+msgstr "รหัส QR สำหรับเชื่อมต่อร้านค้ากับ OpenWoo"
+
+#: includes/class-admin.php:138
+msgid "Order Status After Tracking Scan"
+msgstr "สถานะคำสั่งซื้อหลังสแกนหมายเลขติดตาม"
+
+#: includes/class-orders.php:103 includes/class-orders.php:114
+#: includes/class-orders.php:146 includes/class-orders.php:197
+#: includes/class-orders.php:231
+msgid "Order not found."
+msgstr "ไม่พบคำสั่งซื้อ"
+
+#: includes/class-admin.php:63
+msgid "Pair a phone or web app"
+msgstr "เชื่อมต่อโทรศัพท์หรือเว็บแอป"
+
+#: includes/class-admin.php:89
+msgid "Pairing JSON copied."
+msgstr "คัดลอก JSON สำหรับการเชื่อมต่อแล้ว"
+
+#: includes/class-admin.php:71
+msgid "Permissions:"
+msgstr "สิทธิ์:"
+
+#: includes/class-products.php:61 includes/class-products.php:70
+msgid "Product not found."
+msgstr "ไม่พบสินค้า"
+
+#: includes/class-admin.php:74
+msgid "Read Only"
+msgstr "อ่านอย่างเดียว"
+
+#: includes/class-admin.php:73
+msgid "Read/Write (Orders, Tracking, Products, Customers)"
+msgstr "อ่าน/เขียน (คำสั่งซื้อ การติดตามพัสดุ สินค้า ลูกค้า)"
+
+#: includes/class-admin.php:160
+msgid "Revoke All Sessions"
+msgstr "เพิกถอนทุกเซสชัน"
+
+#: includes/class-admin.php:158
+msgid "Save Settings"
+msgstr "บันทึกการตั้งค่า"
+
+#. Description of the plugin
+#: openwoo-companion.php:4
+msgid "Secure REST API companion plugin for OpenWoo web, PWA, and iOS clients (dashboard, orders, ShipStation tracking, notes, products, customers, and pairing)."
+msgstr "ปลั๊กอิน REST API ที่ปลอดภัยสำหรับ OpenWoo บนเว็บ PWA และ iOS (แดชบอร์ด คำสั่งซื้อ การติดตามผ่าน ShipStation หมายเหตุ สินค้า ลูกค้า และการจับคู่)"
+
+#: includes/class-admin.php:96
+msgid "Security & Workflow Settings"
+msgstr "การตั้งค่าความปลอดภัยและขั้นตอนการทำงาน"
+
+#: includes/class-auth.php:180
+msgid "Session expired. Please sign in again."
+msgstr "เซสชันหมดอายุ โปรดเข้าสู่ระบบอีกครั้ง"
+
+#: includes/class-auth.php:187
+msgid "Session user no longer exists."
+msgstr "ไม่พบบัญชีผู้ใช้ของเซสชันนี้แล้ว"
+
+#: includes/class-admin.php:222
+msgid "Settings saved."
+msgstr "บันทึกการตั้งค่าแล้ว"
+
+#: includes/class-admin.php:166
+msgid "Sign out all active OpenWoo webapp sessions?"
+msgstr "ต้องการออกจากระบบของเซสชันเว็บแอป OpenWoo ที่ใช้งานอยู่ทั้งหมดหรือไม่"
+
+#: includes/class-orders.php:183
+msgid "Status updated automatically after tracking assignment."
+msgstr "อัปเดตสถานะโดยอัตโนมัติหลังจากระบุหมายเลขติดตาม"
+
+#: includes/class-orders.php:134
+msgid "Status updated via OpenWoo."
+msgstr "อัปเดตสถานะผ่าน OpenWoo แล้ว"
+
+#: includes/class-auth.php:313
+msgid "This credential does not have read permission."
+msgstr "ข้อมูลยืนยันตัวตนนี้ไม่มีสิทธิ์อ่าน"
+
+#: includes/class-auth.php:312
+msgid "This credential does not have write permission."
+msgstr "ข้อมูลยืนยันตัวตนนี้ไม่มีสิทธิ์เขียน"
+
+#: includes/class-admin.php:83
+msgid "This payload grants the same access as your API key and will only be shown once."
+msgstr "ข้อมูลการเชื่อมต่อนี้ให้สิทธิ์เข้าถึงเท่ากับคีย์ API ของคุณ และจะแสดงเพียงครั้งเดียว"
+
+#: includes/class-auth.php:368
+msgid "Too many requests. Please wait before retrying."
+msgstr "มีคำขอมากเกินไป โปรดรอสักครู่แล้วลองใหม่"
+
+#. translators: 1: Shipment tracking number, 2: carrier identifier.
+#: includes/class-orders.php:166
+#, php-format
+msgid "Tracking %1$s (%2$s) added via OpenWoo."
+msgstr "เพิ่มหมายเลขติดตาม %1$s (%2$s) ผ่าน OpenWoo แล้ว"
+
+#: includes/class-orders.php:151
+msgid "Tracking number is required."
+msgstr "ต้องระบุหมายเลขติดตาม"
+
+#: includes/class-auth.php:70
+msgid "Unsupported authentication scheme."
+msgstr "ไม่รองรับวิธีการยืนยันตัวตนนี้"
+
+#: includes/class-admin.php:116
+msgid "Webapp Session Timeout"
+msgstr "ระยะเวลาที่เซสชันเว็บแอปใช้งานได้"
+
+#: includes/class-auth.php:99
+msgid "WooCommerce API hashing is unavailable."
+msgstr "ไม่สามารถใช้การแฮชคีย์ API ของ WooCommerce ได้"
+
+#: includes/class-products.php:12
+msgid "WooCommerce is unavailable."
+msgstr "ไม่สามารถใช้ WooCommerce ได้"
+
+#: includes/class-admin.php:230
+msgid "WooCommerce key helpers unavailable."
+msgstr "ไม่สามารถใช้ฟังก์ชันสร้างคีย์ของ WooCommerce ได้"
+
+#: includes/class-admin.php:45
+msgid "You do not have permission to access this page."
+msgstr "คุณไม่มีสิทธิ์เข้าถึงหน้านี้"
+
+#: includes/class-auth.php:321
+msgid "Your WordPress account lacks permission for this action."
+msgstr "บัญชี WordPress ของคุณไม่มีสิทธิ์ดำเนินการนี้"

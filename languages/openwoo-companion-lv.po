@@ -1,0 +1,285 @@
+# OpenWoo Companion translation catalog.
+# This file is distributed under the same license as OpenWoo Companion.
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenWoo Companion 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-05 00:00+0000\n"
+"PO-Revision-Date: 2026-12-05 00:00+0000\n"
+"Last-Translator: OpenWoo contributors\n"
+"Language-Team: Latvian\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: includes/class-auth.php:119
+msgid "API key user no longer exists."
+msgstr "Ar API atslēgu saistītais lietotājs vairs nepastāv."
+
+#: includes/class-rest-controller.php:203
+msgid "Account does not have WooCommerce management permissions."
+msgstr "Kontam nav WooCommerce pārvaldības atļauju."
+
+#: includes/class-admin.php:151
+msgid "Active Webapp Sessions"
+msgstr "Aktīvās tīmekļa lietotnes sesijas"
+
+#: includes/class-admin.php:201
+msgid "All OpenWoo sessions have been revoked."
+msgstr "Visas OpenWoo sesijas ir atsauktas."
+
+#: includes/class-admin.php:101
+msgid "Allowed Webapp Origins (CORS)"
+msgstr "Atļautās tīmekļa lietotnes izcelsmes adreses (CORS)"
+
+#: includes/class-auth.php:143
+msgid "Application passwords are not available."
+msgstr "Lietotņu paroles nav pieejamas."
+
+#: includes/class-auth.php:51
+msgid "Authentication required."
+msgstr "Nepieciešama autentifikācija."
+
+#. translators: %s: OpenWoo REST API path.
+#: includes/class-admin.php:58
+#, php-format
+msgid "Connect OpenWoo clients through %s with WooCommerce REST API keys or WordPress Application Passwords."
+msgstr "Savienojiet OpenWoo klientus, izmantojot %s un WooCommerce REST API atslēgas vai WordPress lietotņu paroles."
+
+#: includes/class-admin.php:88
+msgid "Copy JSON"
+msgstr "Kopēt JSON"
+
+#: includes/class-admin.php:85 includes/class-admin.php:86
+msgid "Copy pairing JSON"
+msgstr "Kopēt savienošanas JSON datus"
+
+#: includes/class-orders.php:241
+msgid "Could not save order note."
+msgstr "Neizdevās saglabāt pasūtījuma piezīmi."
+
+#. translators: %s: WordPress account login.
+#: includes/class-admin.php:66
+#, php-format
+msgid "Create a WooCommerce REST API key for your WordPress account (%s). The consumer secret is shown only once."
+msgstr "Izveidojiet WooCommerce REST API atslēgu savam WordPress kontam (%s). Slepenā atslēga tiek parādīta tikai vienreiz."
+
+#: includes/class-customers.php:51
+msgid "Customer not found."
+msgstr "Klients nav atrasts."
+
+#: includes/class-dashboard.php:33
+msgid "Date range cannot exceed 366 days."
+msgstr "Datumu intervāls nedrīkst pārsniegt 366 dienas."
+
+#: includes/class-admin.php:141
+msgid "Do not change automatically"
+msgstr "Nemainīt automātiski"
+
+#. translators: 1: HTTPS origin example, 2: local origin example, 3: wildcard.
+#: includes/class-admin.php:107
+#, php-format
+msgid "Enter one origin per line, such as %1$s or %2$s. Avoid %3$s in production."
+msgstr "Ievadiet vienu izcelsmes adresi katrā rindā, piemēram, %1$s vai %2$s. Darba vidē neizmantojiet %3$s."
+
+#: includes/class-admin.php:250
+msgid "Failed to create WooCommerce API key."
+msgstr "Neizdevās izveidot WooCommerce API atslēgu."
+
+#: includes/class-admin.php:76
+msgid "Generate pairing QR"
+msgstr "Izveidot savienošanas QR kodu"
+
+#: includes/class-rest-controller.php:176
+msgid "HTTPS is required to create a session."
+msgstr "Lai izveidotu sesiju, nepieciešams HTTPS."
+
+#: includes/class-dashboard.php:29
+msgid "Invalid after/before date range."
+msgstr "Nederīgs sākuma un beigu datumu intervāls."
+
+#: includes/class-auth.php:64
+msgid "Invalid authentication header."
+msgstr "Nederīga autentifikācijas galvene."
+
+#: includes/class-auth.php:85 includes/class-auth.php:114
+#: includes/class-auth.php:148
+msgid "Invalid credentials."
+msgstr "Nederīgi autentifikācijas dati."
+
+#: includes/class-auth.php:160 includes/class-auth.php:173
+msgid "Invalid or expired session."
+msgstr "Nederīga sesija vai tās termiņš ir beidzies."
+
+#: includes/class-orders.php:130
+msgid "Invalid order status."
+msgstr "Nederīgs pasūtījuma statuss."
+
+#: includes/class-products.php:118
+msgid "Invalid variation ID."
+msgstr "Nederīgs variācijas ID."
+
+#: includes/class-admin.php:67
+msgid "Manage WooCommerce API keys"
+msgstr "Pārvaldīt WooCommerce API atslēgas"
+
+#: includes/class-admin.php:189
+msgid "New WooCommerce REST API key generated."
+msgstr "Izveidota jauna WooCommerce REST API atslēga."
+
+#: includes/class-orders.php:236
+msgid "Note content cannot be empty."
+msgstr "Piezīmes teksts nedrīkst būt tukšs."
+
+#: includes/class-admin.php:81
+msgid "Open OpenWoo and choose Scan QR Code."
+msgstr "Atveriet OpenWoo un atlasiet “Skenēt QR kodu”."
+
+#. Author of the plugin
+#: openwoo-companion.php:6
+msgid "OpenWoo"
+msgstr "OpenWoo"
+
+#. Plugin Name of the plugin
+#: openwoo-companion.php:3 includes/class-admin.php:19
+#: includes/class-admin.php:20 includes/class-admin.php:55
+msgid "OpenWoo Companion"
+msgstr "OpenWoo Companion"
+
+#: openwoo-companion.php:96
+msgid "OpenWoo Companion requires WooCommerce to be installed and active."
+msgstr "Lai lietotu OpenWoo Companion, WooCommerce jābūt instalētam un aktivizētam."
+
+#: includes/class-admin.php:82
+msgid "OpenWoo store pairing QR code"
+msgstr "OpenWoo veikala savienošanas QR kods"
+
+#: includes/class-admin.php:138
+msgid "Order Status After Tracking Scan"
+msgstr "Pasūtījuma statuss pēc izsekošanas numura skenēšanas"
+
+#: includes/class-orders.php:103 includes/class-orders.php:114
+#: includes/class-orders.php:146 includes/class-orders.php:197
+#: includes/class-orders.php:231
+msgid "Order not found."
+msgstr "Pasūtījums nav atrasts."
+
+#: includes/class-admin.php:63
+msgid "Pair a phone or web app"
+msgstr "Savienot tālruni vai tīmekļa lietotni"
+
+#: includes/class-admin.php:89
+msgid "Pairing JSON copied."
+msgstr "Savienošanas JSON dati ir nokopēti."
+
+#: includes/class-admin.php:71
+msgid "Permissions:"
+msgstr "Atļaujas:"
+
+#: includes/class-products.php:61 includes/class-products.php:70
+msgid "Product not found."
+msgstr "Produkts nav atrasts."
+
+#: includes/class-admin.php:74
+msgid "Read Only"
+msgstr "Tikai lasīšana"
+
+#: includes/class-admin.php:73
+msgid "Read/Write (Orders, Tracking, Products, Customers)"
+msgstr "Lasīšana un rakstīšana (pasūtījumi, izsekošana, produkti, klienti)"
+
+#: includes/class-admin.php:160
+msgid "Revoke All Sessions"
+msgstr "Atsaukt visas sesijas"
+
+#: includes/class-admin.php:158
+msgid "Save Settings"
+msgstr "Saglabāt iestatījumus"
+
+#. Description of the plugin
+#: openwoo-companion.php:4
+msgid "Secure REST API companion plugin for OpenWoo web, PWA, and iOS clients (dashboard, orders, ShipStation tracking, notes, products, customers, and pairing)."
+msgstr "Drošs REST API spraudnis OpenWoo tīmekļa, PWA un iOS klientiem. Atbalsta informācijas paneli, pasūtījumus, ShipStation izsekošanu, piezīmes, produktus, klientus un savienošanu."
+
+#: includes/class-admin.php:96
+msgid "Security & Workflow Settings"
+msgstr "Drošības un darbplūsmas iestatījumi"
+
+#: includes/class-auth.php:180
+msgid "Session expired. Please sign in again."
+msgstr "Sesijas termiņš ir beidzies. Pierakstieties vēlreiz."
+
+#: includes/class-auth.php:187
+msgid "Session user no longer exists."
+msgstr "Ar sesiju saistītais lietotājs vairs nepastāv."
+
+#: includes/class-admin.php:222
+msgid "Settings saved."
+msgstr "Iestatījumi saglabāti."
+
+#: includes/class-admin.php:166
+msgid "Sign out all active OpenWoo webapp sessions?"
+msgstr "Vai izrakstīt lietotājus no visām aktīvajām OpenWoo tīmekļa lietotnes sesijām?"
+
+#: includes/class-orders.php:183
+msgid "Status updated automatically after tracking assignment."
+msgstr "Statuss automātiski atjaunināts pēc izsekošanas numura piešķiršanas."
+
+#: includes/class-orders.php:134
+msgid "Status updated via OpenWoo."
+msgstr "Statuss atjaunināts, izmantojot OpenWoo."
+
+#: includes/class-auth.php:313
+msgid "This credential does not have read permission."
+msgstr "Šiem autentifikācijas datiem nav lasīšanas atļaujas."
+
+#: includes/class-auth.php:312
+msgid "This credential does not have write permission."
+msgstr "Šiem autentifikācijas datiem nav rakstīšanas atļaujas."
+
+#: includes/class-admin.php:83
+msgid "This payload grants the same access as your API key and will only be shown once."
+msgstr "Šie dati piešķir tādas pašas piekļuves tiesības kā API atslēga un tiek parādīti tikai vienreiz."
+
+#: includes/class-auth.php:368
+msgid "Too many requests. Please wait before retrying."
+msgstr "Pārāk daudz pieprasījumu. Uzgaidiet un mēģiniet vēlreiz."
+
+#. translators: 1: Shipment tracking number, 2: carrier identifier.
+#: includes/class-orders.php:166
+#, php-format
+msgid "Tracking %1$s (%2$s) added via OpenWoo."
+msgstr "Izsekošanas numurs %1$s (%2$s) pievienots, izmantojot OpenWoo."
+
+#: includes/class-orders.php:151
+msgid "Tracking number is required."
+msgstr "Nepieciešams izsekošanas numurs."
+
+#: includes/class-auth.php:70
+msgid "Unsupported authentication scheme."
+msgstr "Neatbalstīta autentifikācijas shēma."
+
+#: includes/class-admin.php:116
+msgid "Webapp Session Timeout"
+msgstr "Tīmekļa lietotnes sesijas ilgums"
+
+#: includes/class-auth.php:99
+msgid "WooCommerce API hashing is unavailable."
+msgstr "WooCommerce API jaukšanas funkcija nav pieejama."
+
+#: includes/class-products.php:12
+msgid "WooCommerce is unavailable."
+msgstr "WooCommerce nav pieejams."
+
+#: includes/class-admin.php:230
+msgid "WooCommerce key helpers unavailable."
+msgstr "WooCommerce atslēgu palīgfunkcijas nav pieejamas."
+
+#: includes/class-admin.php:45
+msgid "You do not have permission to access this page."
+msgstr "Jums nav atļaujas piekļūt šai lapai."
+
+#: includes/class-auth.php:321
+msgid "Your WordPress account lacks permission for this action."
+msgstr "Jūsu WordPress kontam nav atļaujas veikt šo darbību."

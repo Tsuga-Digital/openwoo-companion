@@ -1,0 +1,285 @@
+# OpenWoo Companion translation catalog.
+# This file is distributed under the same license as OpenWoo Companion.
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenWoo Companion 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-05 00:00+0000\n"
+"PO-Revision-Date: 2026-12-05 00:00+0000\n"
+"Last-Translator: OpenWoo contributors\n"
+"Language-Team: Danish\n"
+"Language: da_DK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: includes/class-auth.php:119
+msgid "API key user no longer exists."
+msgstr "Brugeren, som API-nøglen tilhører, findes ikke længere."
+
+#: includes/class-rest-controller.php:203
+msgid "Account does not have WooCommerce management permissions."
+msgstr "Kontoen har ikke tilladelse til at administrere WooCommerce."
+
+#: includes/class-admin.php:151
+msgid "Active Webapp Sessions"
+msgstr "Aktive webappsessioner"
+
+#: includes/class-admin.php:201
+msgid "All OpenWoo sessions have been revoked."
+msgstr "Alle OpenWoo-sessioner er tilbagekaldt."
+
+#: includes/class-admin.php:101
+msgid "Allowed Webapp Origins (CORS)"
+msgstr "Tilladte webappoprindelser (CORS)"
+
+#: includes/class-auth.php:143
+msgid "Application passwords are not available."
+msgstr "App-adgangskoder er ikke tilgængelige."
+
+#: includes/class-auth.php:51
+msgid "Authentication required."
+msgstr "Godkendelse er påkrævet."
+
+#. translators: %s: OpenWoo REST API path.
+#: includes/class-admin.php:58
+#, php-format
+msgid "Connect OpenWoo clients through %s with WooCommerce REST API keys or WordPress Application Passwords."
+msgstr "Forbind OpenWoo-klienter via %s med WooCommerce REST API-nøgler eller WordPress-app-adgangskoder."
+
+#: includes/class-admin.php:88
+msgid "Copy JSON"
+msgstr "Kopiér JSON"
+
+#: includes/class-admin.php:85 includes/class-admin.php:86
+msgid "Copy pairing JSON"
+msgstr "Kopiér parrings-JSON"
+
+#: includes/class-orders.php:241
+msgid "Could not save order note."
+msgstr "Ordrenoten kunne ikke gemmes."
+
+#. translators: %s: WordPress account login.
+#: includes/class-admin.php:66
+#, php-format
+msgid "Create a WooCommerce REST API key for your WordPress account (%s). The consumer secret is shown only once."
+msgstr "Opret en WooCommerce REST API-nøgle til din WordPress-konto (%s). Den hemmelige nøgle vises kun én gang."
+
+#: includes/class-customers.php:51
+msgid "Customer not found."
+msgstr "Kunden blev ikke fundet."
+
+#: includes/class-dashboard.php:33
+msgid "Date range cannot exceed 366 days."
+msgstr "Datointervallet må ikke overstige 366 dage."
+
+#: includes/class-admin.php:141
+msgid "Do not change automatically"
+msgstr "Skift ikke automatisk"
+
+#. translators: 1: HTTPS origin example, 2: local origin example, 3: wildcard.
+#: includes/class-admin.php:107
+#, php-format
+msgid "Enter one origin per line, such as %1$s or %2$s. Avoid %3$s in production."
+msgstr "Angiv én oprindelse pr. linje, f.eks. %1$s eller %2$s. Undgå %3$s i produktionsmiljøet."
+
+#: includes/class-admin.php:250
+msgid "Failed to create WooCommerce API key."
+msgstr "WooCommerce API-nøglen kunne ikke oprettes."
+
+#: includes/class-admin.php:76
+msgid "Generate pairing QR"
+msgstr "Opret QR-kode til parring"
+
+#: includes/class-rest-controller.php:176
+msgid "HTTPS is required to create a session."
+msgstr "HTTPS er påkrævet for at oprette en session."
+
+#: includes/class-dashboard.php:29
+msgid "Invalid after/before date range."
+msgstr "Ugyldig start- eller slutdato for datointervallet."
+
+#: includes/class-auth.php:64
+msgid "Invalid authentication header."
+msgstr "Ugyldig godkendelsesheader."
+
+#: includes/class-auth.php:85 includes/class-auth.php:114
+#: includes/class-auth.php:148
+msgid "Invalid credentials."
+msgstr "Ugyldige legitimationsoplysninger."
+
+#: includes/class-auth.php:160 includes/class-auth.php:173
+msgid "Invalid or expired session."
+msgstr "Ugyldig eller udløbet session."
+
+#: includes/class-orders.php:130
+msgid "Invalid order status."
+msgstr "Ugyldig ordrestatus."
+
+#: includes/class-products.php:118
+msgid "Invalid variation ID."
+msgstr "Ugyldigt variations-id."
+
+#: includes/class-admin.php:67
+msgid "Manage WooCommerce API keys"
+msgstr "Administrer WooCommerce API-nøgler"
+
+#: includes/class-admin.php:189
+msgid "New WooCommerce REST API key generated."
+msgstr "En ny WooCommerce REST API-nøgle er oprettet."
+
+#: includes/class-orders.php:236
+msgid "Note content cannot be empty."
+msgstr "Noten må ikke være tom."
+
+#: includes/class-admin.php:81
+msgid "Open OpenWoo and choose Scan QR Code."
+msgstr "Åbn OpenWoo, og vælg Scan QR-kode."
+
+#. Author of the plugin
+#: openwoo-companion.php:6
+msgid "OpenWoo"
+msgstr "OpenWoo"
+
+#. Plugin Name of the plugin
+#: openwoo-companion.php:3 includes/class-admin.php:19
+#: includes/class-admin.php:20 includes/class-admin.php:55
+msgid "OpenWoo Companion"
+msgstr "OpenWoo Companion"
+
+#: openwoo-companion.php:96
+msgid "OpenWoo Companion requires WooCommerce to be installed and active."
+msgstr "WooCommerce skal være installeret og aktivt, før OpenWoo Companion kan bruges."
+
+#: includes/class-admin.php:82
+msgid "OpenWoo store pairing QR code"
+msgstr "QR-kode til at parre butikken med OpenWoo"
+
+#: includes/class-admin.php:138
+msgid "Order Status After Tracking Scan"
+msgstr "Ordrestatus efter scanning af sporingsnummer"
+
+#: includes/class-orders.php:103 includes/class-orders.php:114
+#: includes/class-orders.php:146 includes/class-orders.php:197
+#: includes/class-orders.php:231
+msgid "Order not found."
+msgstr "Ordren blev ikke fundet."
+
+#: includes/class-admin.php:63
+msgid "Pair a phone or web app"
+msgstr "Par en telefon eller webapp"
+
+#: includes/class-admin.php:89
+msgid "Pairing JSON copied."
+msgstr "Parrings-JSON er kopieret."
+
+#: includes/class-admin.php:71
+msgid "Permissions:"
+msgstr "Tilladelser:"
+
+#: includes/class-products.php:61 includes/class-products.php:70
+msgid "Product not found."
+msgstr "Produktet blev ikke fundet."
+
+#: includes/class-admin.php:74
+msgid "Read Only"
+msgstr "Kun læsning"
+
+#: includes/class-admin.php:73
+msgid "Read/Write (Orders, Tracking, Products, Customers)"
+msgstr "Læsning/skrivning (ordrer, sporing, produkter, kunder)"
+
+#: includes/class-admin.php:160
+msgid "Revoke All Sessions"
+msgstr "Tilbagekald alle sessioner"
+
+#: includes/class-admin.php:158
+msgid "Save Settings"
+msgstr "Gem indstillinger"
+
+#. Description of the plugin
+#: openwoo-companion.php:4
+msgid "Secure REST API companion plugin for OpenWoo web, PWA, and iOS clients (dashboard, orders, ShipStation tracking, notes, products, customers, and pairing)."
+msgstr "Sikkert REST API-plugin til OpenWoo på web, PWA og iOS (kontrolpanel, ordrer, ShipStation-sporing, noter, produkter, kunder og parring)."
+
+#: includes/class-admin.php:96
+msgid "Security & Workflow Settings"
+msgstr "Indstillinger for sikkerhed og arbejdsgange"
+
+#: includes/class-auth.php:180
+msgid "Session expired. Please sign in again."
+msgstr "Sessionen er udløbet. Log ind igen."
+
+#: includes/class-auth.php:187
+msgid "Session user no longer exists."
+msgstr "Brugeren, som sessionen tilhører, findes ikke længere."
+
+#: includes/class-admin.php:222
+msgid "Settings saved."
+msgstr "Indstillingerne er gemt."
+
+#: includes/class-admin.php:166
+msgid "Sign out all active OpenWoo webapp sessions?"
+msgstr "Vil du logge ud af alle aktive OpenWoo-webappsessioner?"
+
+#: includes/class-orders.php:183
+msgid "Status updated automatically after tracking assignment."
+msgstr "Status blev opdateret automatisk, da sporingsoplysningerne blev tilføjet."
+
+#: includes/class-orders.php:134
+msgid "Status updated via OpenWoo."
+msgstr "Status blev opdateret via OpenWoo."
+
+#: includes/class-auth.php:313
+msgid "This credential does not have read permission."
+msgstr "Disse legitimationsoplysninger giver ikke læsetilladelse."
+
+#: includes/class-auth.php:312
+msgid "This credential does not have write permission."
+msgstr "Disse legitimationsoplysninger giver ikke skrivetilladelse."
+
+#: includes/class-admin.php:83
+msgid "This payload grants the same access as your API key and will only be shown once."
+msgstr "Disse oplysninger giver samme adgang som din API-nøgle og vises kun én gang."
+
+#: includes/class-auth.php:368
+msgid "Too many requests. Please wait before retrying."
+msgstr "For mange anmodninger. Vent, før du prøver igen."
+
+#. translators: 1: Shipment tracking number, 2: carrier identifier.
+#: includes/class-orders.php:166
+#, php-format
+msgid "Tracking %1$s (%2$s) added via OpenWoo."
+msgstr "Sporingsnummer %1$s (%2$s) blev tilføjet via OpenWoo."
+
+#: includes/class-orders.php:151
+msgid "Tracking number is required."
+msgstr "Sporingsnummer er påkrævet."
+
+#: includes/class-auth.php:70
+msgid "Unsupported authentication scheme."
+msgstr "Godkendelsesmetoden understøttes ikke."
+
+#: includes/class-admin.php:116
+msgid "Webapp Session Timeout"
+msgstr "Tidsgrænse for webappsessioner"
+
+#: includes/class-auth.php:99
+msgid "WooCommerce API hashing is unavailable."
+msgstr "WooCommerces funktion til at hashe API-nøgler er ikke tilgængelig."
+
+#: includes/class-products.php:12
+msgid "WooCommerce is unavailable."
+msgstr "WooCommerce er ikke tilgængeligt."
+
+#: includes/class-admin.php:230
+msgid "WooCommerce key helpers unavailable."
+msgstr "WooCommerces funktioner til at oprette nøgler er ikke tilgængelige."
+
+#: includes/class-admin.php:45
+msgid "You do not have permission to access this page."
+msgstr "Du har ikke tilladelse til at tilgå denne side."
+
+#: includes/class-auth.php:321
+msgid "Your WordPress account lacks permission for this action."
+msgstr "Din WordPress-konto har ikke tilladelse til at udføre denne handling."

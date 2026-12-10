@@ -1,0 +1,285 @@
+# OpenWoo Companion translation catalog.
+# This file is distributed under the same license as OpenWoo Companion.
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenWoo Companion 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-05 00:00+0000\n"
+"PO-Revision-Date: 2026-12-05 00:00+0000\n"
+"Last-Translator: OpenWoo contributors\n"
+"Language-Team: Malay (Malaysia)\n"
+"Language: ms_MY\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: includes/class-auth.php:119
+msgid "API key user no longer exists."
+msgstr "Pengguna yang dipautkan kepada kunci API tidak lagi wujud."
+
+#: includes/class-rest-controller.php:203
+msgid "Account does not have WooCommerce management permissions."
+msgstr "Akaun ini tiada kebenaran untuk mengurus WooCommerce."
+
+#: includes/class-admin.php:151
+msgid "Active Webapp Sessions"
+msgstr "Sesi Aplikasi Web Aktif"
+
+#: includes/class-admin.php:201
+msgid "All OpenWoo sessions have been revoked."
+msgstr "Semua sesi OpenWoo telah dibatalkan."
+
+#: includes/class-admin.php:101
+msgid "Allowed Webapp Origins (CORS)"
+msgstr "Origin Aplikasi Web yang Dibenarkan (CORS)"
+
+#: includes/class-auth.php:143
+msgid "Application passwords are not available."
+msgstr "Kata laluan aplikasi tidak tersedia."
+
+#: includes/class-auth.php:51
+msgid "Authentication required."
+msgstr "Pengesahan diperlukan."
+
+#. translators: %s: OpenWoo REST API path.
+#: includes/class-admin.php:58
+#, php-format
+msgid "Connect OpenWoo clients through %s with WooCommerce REST API keys or WordPress Application Passwords."
+msgstr "Sambungkan klien OpenWoo melalui %s dengan kunci REST API WooCommerce atau Kata Laluan Aplikasi WordPress."
+
+#: includes/class-admin.php:88
+msgid "Copy JSON"
+msgstr "Salin JSON"
+
+#: includes/class-admin.php:85 includes/class-admin.php:86
+msgid "Copy pairing JSON"
+msgstr "Salin JSON penggandingan"
+
+#: includes/class-orders.php:241
+msgid "Could not save order note."
+msgstr "Nota pesanan tidak dapat disimpan."
+
+#. translators: %s: WordPress account login.
+#: includes/class-admin.php:66
+#, php-format
+msgid "Create a WooCommerce REST API key for your WordPress account (%s). The consumer secret is shown only once."
+msgstr "Cipta kunci REST API WooCommerce untuk akaun WordPress anda (%s). Rahsia pengguna hanya dipaparkan sekali."
+
+#: includes/class-customers.php:51
+msgid "Customer not found."
+msgstr "Pelanggan tidak ditemui."
+
+#: includes/class-dashboard.php:33
+msgid "Date range cannot exceed 366 days."
+msgstr "Julat tarikh tidak boleh melebihi 366 hari."
+
+#: includes/class-admin.php:141
+msgid "Do not change automatically"
+msgstr "Jangan ubah secara automatik"
+
+#. translators: 1: HTTPS origin example, 2: local origin example, 3: wildcard.
+#: includes/class-admin.php:107
+#, php-format
+msgid "Enter one origin per line, such as %1$s or %2$s. Avoid %3$s in production."
+msgstr "Masukkan satu origin bagi setiap baris, seperti %1$s atau %2$s. Elakkan %3$s dalam persekitaran pengeluaran."
+
+#: includes/class-admin.php:250
+msgid "Failed to create WooCommerce API key."
+msgstr "Gagal mencipta kunci REST API WooCommerce."
+
+#: includes/class-admin.php:76
+msgid "Generate pairing QR"
+msgstr "Jana kod QR penggandingan"
+
+#: includes/class-rest-controller.php:176
+msgid "HTTPS is required to create a session."
+msgstr "HTTPS diperlukan untuk mencipta sesi."
+
+#: includes/class-dashboard.php:29
+msgid "Invalid after/before date range."
+msgstr "Julat tarikh sebelum atau selepas tidak sah."
+
+#: includes/class-auth.php:64
+msgid "Invalid authentication header."
+msgstr "Pengepala pengesahan tidak sah."
+
+#: includes/class-auth.php:85 includes/class-auth.php:114
+#: includes/class-auth.php:148
+msgid "Invalid credentials."
+msgstr "Bukti kelayakan tidak sah."
+
+#: includes/class-auth.php:160 includes/class-auth.php:173
+msgid "Invalid or expired session."
+msgstr "Sesi tidak sah atau telah tamat tempoh."
+
+#: includes/class-orders.php:130
+msgid "Invalid order status."
+msgstr "Status pesanan tidak sah."
+
+#: includes/class-products.php:118
+msgid "Invalid variation ID."
+msgstr "ID variasi tidak sah."
+
+#: includes/class-admin.php:67
+msgid "Manage WooCommerce API keys"
+msgstr "Urus kunci API WooCommerce"
+
+#: includes/class-admin.php:189
+msgid "New WooCommerce REST API key generated."
+msgstr "Kunci REST API WooCommerce baharu telah dijana."
+
+#: includes/class-orders.php:236
+msgid "Note content cannot be empty."
+msgstr "Kandungan nota tidak boleh kosong."
+
+#: includes/class-admin.php:81
+msgid "Open OpenWoo and choose Scan QR Code."
+msgstr "Buka OpenWoo dan pilih Imbas Kod QR."
+
+#. Author of the plugin
+#: openwoo-companion.php:6
+msgid "OpenWoo"
+msgstr "OpenWoo"
+
+#. Plugin Name of the plugin
+#: openwoo-companion.php:3 includes/class-admin.php:19
+#: includes/class-admin.php:20 includes/class-admin.php:55
+msgid "OpenWoo Companion"
+msgstr "OpenWoo Companion"
+
+#: openwoo-companion.php:96
+msgid "OpenWoo Companion requires WooCommerce to be installed and active."
+msgstr "OpenWoo Companion memerlukan WooCommerce dipasang dan diaktifkan."
+
+#: includes/class-admin.php:82
+msgid "OpenWoo store pairing QR code"
+msgstr "Kod QR penggandingan kedai OpenWoo"
+
+#: includes/class-admin.php:138
+msgid "Order Status After Tracking Scan"
+msgstr "Status Pesanan Selepas Imbasan Penjejakan"
+
+#: includes/class-orders.php:103 includes/class-orders.php:114
+#: includes/class-orders.php:146 includes/class-orders.php:197
+#: includes/class-orders.php:231
+msgid "Order not found."
+msgstr "Pesanan tidak ditemui."
+
+#: includes/class-admin.php:63
+msgid "Pair a phone or web app"
+msgstr "Gandingkan telefon atau aplikasi web"
+
+#: includes/class-admin.php:89
+msgid "Pairing JSON copied."
+msgstr "JSON penggandingan telah disalin."
+
+#: includes/class-admin.php:71
+msgid "Permissions:"
+msgstr "Kebenaran:"
+
+#: includes/class-products.php:61 includes/class-products.php:70
+msgid "Product not found."
+msgstr "Produk tidak ditemui."
+
+#: includes/class-admin.php:74
+msgid "Read Only"
+msgstr "Baca Sahaja"
+
+#: includes/class-admin.php:73
+msgid "Read/Write (Orders, Tracking, Products, Customers)"
+msgstr "Baca/Tulis (Pesanan, Penjejakan, Produk, Pelanggan)"
+
+#: includes/class-admin.php:160
+msgid "Revoke All Sessions"
+msgstr "Batalkan Semua Sesi"
+
+#: includes/class-admin.php:158
+msgid "Save Settings"
+msgstr "Simpan Tetapan"
+
+#. Description of the plugin
+#: openwoo-companion.php:4
+msgid "Secure REST API companion plugin for OpenWoo web, PWA, and iOS clients (dashboard, orders, ShipStation tracking, notes, products, customers, and pairing)."
+msgstr "Pemalam pendamping REST API yang selamat untuk klien web, PWA dan iOS OpenWoo (papan pemuka, pesanan, penjejakan ShipStation, nota, produk, pelanggan dan penggandingan)."
+
+#: includes/class-admin.php:96
+msgid "Security & Workflow Settings"
+msgstr "Tetapan Keselamatan dan Aliran Kerja"
+
+#: includes/class-auth.php:180
+msgid "Session expired. Please sign in again."
+msgstr "Sesi telah tamat tempoh. Sila log masuk semula."
+
+#: includes/class-auth.php:187
+msgid "Session user no longer exists."
+msgstr "Pengguna bagi sesi ini tidak lagi wujud."
+
+#: includes/class-admin.php:222
+msgid "Settings saved."
+msgstr "Tetapan disimpan."
+
+#: includes/class-admin.php:166
+msgid "Sign out all active OpenWoo webapp sessions?"
+msgstr "Log keluar daripada semua sesi aplikasi web OpenWoo yang aktif?"
+
+#: includes/class-orders.php:183
+msgid "Status updated automatically after tracking assignment."
+msgstr "Status dikemas kini secara automatik selepas nombor penjejakan ditambah."
+
+#: includes/class-orders.php:134
+msgid "Status updated via OpenWoo."
+msgstr "Status dikemas kini melalui OpenWoo."
+
+#: includes/class-auth.php:313
+msgid "This credential does not have read permission."
+msgstr "Bukti kelayakan ini tiada kebenaran membaca."
+
+#: includes/class-auth.php:312
+msgid "This credential does not have write permission."
+msgstr "Bukti kelayakan ini tiada kebenaran menulis."
+
+#: includes/class-admin.php:83
+msgid "This payload grants the same access as your API key and will only be shown once."
+msgstr "Data ini memberikan akses yang sama seperti kunci API anda dan hanya dipaparkan sekali."
+
+#: includes/class-auth.php:368
+msgid "Too many requests. Please wait before retrying."
+msgstr "Terlalu banyak permintaan. Sila tunggu sebelum mencuba lagi."
+
+#. translators: 1: Shipment tracking number, 2: carrier identifier.
+#: includes/class-orders.php:166
+#, php-format
+msgid "Tracking %1$s (%2$s) added via OpenWoo."
+msgstr "Penjejakan %1$s (%2$s) ditambahkan melalui OpenWoo."
+
+#: includes/class-orders.php:151
+msgid "Tracking number is required."
+msgstr "Nombor penjejakan diperlukan."
+
+#: includes/class-auth.php:70
+msgid "Unsupported authentication scheme."
+msgstr "Skema pengesahan tidak disokong."
+
+#: includes/class-admin.php:116
+msgid "Webapp Session Timeout"
+msgstr "Tempoh Tamat Sesi Aplikasi Web"
+
+#: includes/class-auth.php:99
+msgid "WooCommerce API hashing is unavailable."
+msgstr "Fungsi cincang API WooCommerce tidak tersedia."
+
+#: includes/class-products.php:12
+msgid "WooCommerce is unavailable."
+msgstr "WooCommerce tidak tersedia."
+
+#: includes/class-admin.php:230
+msgid "WooCommerce key helpers unavailable."
+msgstr "Fungsi kunci WooCommerce tidak tersedia."
+
+#: includes/class-admin.php:45
+msgid "You do not have permission to access this page."
+msgstr "Anda tiada kebenaran untuk mengakses halaman ini."
+
+#: includes/class-auth.php:321
+msgid "Your WordPress account lacks permission for this action."
+msgstr "Akaun WordPress anda tiada kebenaran untuk melakukan tindakan ini."

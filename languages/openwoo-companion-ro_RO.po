@@ -1,0 +1,286 @@
+# OpenWoo Companion translation catalog.
+# This file is distributed under the same license as OpenWoo Companion.
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenWoo Companion 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-05 00:00+0000\n"
+"PO-Revision-Date: 2026-12-08 00:00+0000\n"
+"Last-Translator: OpenWoo contributors\n"
+"Language-Team: ro_RO\n"
+"Language: ro_RO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100>0 && n%100<20)) ? 1 : 2);\n"
+
+#: includes/class-auth.php:119
+msgid "API key user no longer exists."
+msgstr "Utilizatorul asociat cheii API nu mai există."
+
+#: includes/class-rest-controller.php:203
+msgid "Account does not have WooCommerce management permissions."
+msgstr "Contul nu are permisiuni de administrare WooCommerce."
+
+#: includes/class-admin.php:151
+msgid "Active Webapp Sessions"
+msgstr "Sesiuni active ale aplicației web"
+
+#: includes/class-admin.php:201
+msgid "All OpenWoo sessions have been revoked."
+msgstr "Toate sesiunile OpenWoo au fost revocate."
+
+#: includes/class-admin.php:101
+msgid "Allowed Webapp Origins (CORS)"
+msgstr "Origini permise pentru aplicația web (CORS)"
+
+#: includes/class-auth.php:143
+msgid "Application passwords are not available."
+msgstr "Parolele pentru aplicații nu sunt disponibile."
+
+#: includes/class-auth.php:51
+msgid "Authentication required."
+msgstr "Autentificarea este obligatorie."
+
+#. translators: %s: OpenWoo REST API path.
+#: includes/class-admin.php:58
+#, php-format
+msgid "Connect OpenWoo clients through %s with WooCommerce REST API keys or WordPress Application Passwords."
+msgstr "Conectează clienții OpenWoo prin %s folosind chei WooCommerce REST API sau parole pentru aplicații WordPress."
+
+#: includes/class-admin.php:88
+msgid "Copy JSON"
+msgstr "Copiază JSON-ul"
+
+#: includes/class-admin.php:85 includes/class-admin.php:86
+msgid "Copy pairing JSON"
+msgstr "Copiază JSON-ul de asociere"
+
+#: includes/class-orders.php:241
+msgid "Could not save order note."
+msgstr "Nota de comandă nu a putut fi salvată."
+
+#. translators: %s: WordPress account login.
+#: includes/class-admin.php:66
+#, php-format
+msgid "Create a WooCommerce REST API key for your WordPress account (%s). The consumer secret is shown only once."
+msgstr "Creează o cheie WooCommerce REST API pentru contul tău WordPress (%s). Secretul de consumator este afișat o singură dată."
+
+#: includes/class-customers.php:51
+msgid "Customer not found."
+msgstr "Clientul nu a fost găsit."
+
+#: includes/class-dashboard.php:33
+msgid "Date range cannot exceed 366 days."
+msgstr "Intervalul de date nu poate depăși 366 de zile."
+
+#: includes/class-admin.php:141
+msgid "Do not change automatically"
+msgstr "Nu modifica automat"
+
+#. translators: 1: HTTPS origin example, 2: local origin example, 3: wildcard.
+#: includes/class-admin.php:107
+#, php-format
+msgid "Enter one origin per line, such as %1$s or %2$s. Avoid %3$s in production."
+msgstr "Introdu o origine pe fiecare rând, de exemplu %1$s sau %2$s. Evită %3$s în producție."
+
+#: includes/class-admin.php:250
+msgid "Failed to create WooCommerce API key."
+msgstr "Cheia WooCommerce API nu a putut fi creată."
+
+#: includes/class-admin.php:76
+msgid "Generate pairing QR"
+msgstr "Generează codul QR de asociere"
+
+#: includes/class-rest-controller.php:176
+msgid "HTTPS is required to create a session."
+msgstr "Pentru a crea o sesiune este necesar HTTPS."
+
+#: includes/class-dashboard.php:29
+msgid "Invalid after/before date range."
+msgstr "Interval de date de la/până la nevalid."
+
+#: includes/class-auth.php:64
+msgid "Invalid authentication header."
+msgstr "Antet de autentificare nevalid."
+
+#: includes/class-auth.php:85 includes/class-auth.php:114
+#: includes/class-auth.php:148
+msgid "Invalid credentials."
+msgstr "Date de autentificare nevalide."
+
+#: includes/class-auth.php:160 includes/class-auth.php:173
+msgid "Invalid or expired session."
+msgstr "Sesiune nevalidă sau expirată."
+
+#: includes/class-orders.php:130
+msgid "Invalid order status."
+msgstr "Stare de comandă nevalidă."
+
+#: includes/class-products.php:118
+msgid "Invalid variation ID."
+msgstr "ID de variație nevalid."
+
+#: includes/class-admin.php:67
+msgid "Manage WooCommerce API keys"
+msgstr "Gestionează cheile WooCommerce API"
+
+#: includes/class-admin.php:189
+msgid "New WooCommerce REST API key generated."
+msgstr "A fost generată o nouă cheie WooCommerce REST API."
+
+#: includes/class-orders.php:236
+msgid "Note content cannot be empty."
+msgstr "Conținutul notei nu poate fi gol."
+
+#: includes/class-admin.php:81
+msgid "Open OpenWoo and choose Scan QR Code."
+msgstr "Deschide OpenWoo și alege Scanează codul QR."
+
+#. Author of the plugin
+#: openwoo-companion.php:6
+msgid "OpenWoo"
+msgstr "OpenWoo"
+
+#. Plugin Name of the plugin
+#: openwoo-companion.php:3 includes/class-admin.php:19
+#: includes/class-admin.php:20 includes/class-admin.php:55
+msgid "OpenWoo Companion"
+msgstr "OpenWoo Companion"
+
+#: openwoo-companion.php:96
+msgid "OpenWoo Companion requires WooCommerce to be installed and active."
+msgstr "OpenWoo Companion necesită ca WooCommerce să fie instalat și activ."
+
+#: includes/class-admin.php:82
+msgid "OpenWoo store pairing QR code"
+msgstr "Cod QR pentru asocierea magazinului OpenWoo"
+
+#: includes/class-admin.php:138
+msgid "Order Status After Tracking Scan"
+msgstr "Starea comenzii după scanarea numărului de urmărire"
+
+#: includes/class-orders.php:103 includes/class-orders.php:114
+#: includes/class-orders.php:146 includes/class-orders.php:197
+#: includes/class-orders.php:231
+msgid "Order not found."
+msgstr "Comanda nu a fost găsită."
+
+#: includes/class-admin.php:63
+msgid "Pair a phone or web app"
+msgstr "Asociază un telefon sau o aplicație web"
+
+#: includes/class-admin.php:89
+msgid "Pairing JSON copied."
+msgstr "JSON-ul de asociere a fost copiat."
+
+#: includes/class-admin.php:71
+msgid "Permissions:"
+msgstr "Permisiuni:"
+
+#: includes/class-products.php:61 includes/class-products.php:70
+msgid "Product not found."
+msgstr "Produsul nu a fost găsit."
+
+#: includes/class-admin.php:74
+msgid "Read Only"
+msgstr "Doar citire"
+
+#: includes/class-admin.php:73
+msgid "Read/Write (Orders, Tracking, Products, Customers)"
+msgstr "Citire și scriere (comenzi, urmărire, produse, clienți)"
+
+#: includes/class-admin.php:160
+msgid "Revoke All Sessions"
+msgstr "Revocă toate sesiunile"
+
+#: includes/class-admin.php:158
+msgid "Save Settings"
+msgstr "Salvează setările"
+
+#. Description of the plugin
+#: openwoo-companion.php:4
+msgid "Secure REST API companion plugin for OpenWoo web, PWA, and iOS clients (dashboard, orders, ShipStation tracking, notes, products, customers, and pairing)."
+msgstr "Modul REST API securizat pentru clienții OpenWoo web, PWA și iOS (panou de control, comenzi, urmărire ShipStation, note, produse, clienți și asociere)."
+
+#: includes/class-admin.php:96
+msgid "Security & Workflow Settings"
+msgstr "Setări de securitate și flux de lucru"
+
+#: includes/class-auth.php:180
+msgid "Session expired. Please sign in again."
+msgstr "Sesiunea a expirat. Autentifică-te din nou."
+
+#: includes/class-auth.php:187
+msgid "Session user no longer exists."
+msgstr "Utilizatorul acestei sesiuni nu mai există."
+
+#: includes/class-admin.php:222
+msgid "Settings saved."
+msgstr "Setările au fost salvate."
+
+#: includes/class-admin.php:166
+msgid "Sign out all active OpenWoo webapp sessions?"
+msgstr "Deconectezi toate sesiunile active ale aplicației web OpenWoo?"
+
+#: includes/class-orders.php:183
+msgid "Status updated automatically after tracking assignment."
+msgstr "Starea a fost actualizată automat după atribuirea numărului de urmărire."
+
+#: includes/class-orders.php:134
+msgid "Status updated via OpenWoo."
+msgstr "Starea a fost actualizată prin OpenWoo."
+
+#: includes/class-auth.php:313
+msgid "This credential does not have read permission."
+msgstr "Aceste date de autentificare nu au permisiune de citire."
+
+#: includes/class-auth.php:312
+msgid "This credential does not have write permission."
+msgstr "Aceste date de autentificare nu au permisiune de scriere."
+
+#: includes/class-admin.php:83
+msgid "This payload grants the same access as your API key and will only be shown once."
+msgstr "Aceste date oferă același acces ca cheia API și vor fi afișate o singură dată."
+
+#: includes/class-auth.php:368
+msgid "Too many requests. Please wait before retrying."
+msgstr "Prea multe solicitări. Așteaptă înainte de a încerca din nou."
+
+#. translators: 1: Shipment tracking number, 2: carrier identifier.
+#: includes/class-orders.php:166
+#, php-format
+msgid "Tracking %1$s (%2$s) added via OpenWoo."
+msgstr "Numărul de urmărire %1$s (%2$s) a fost adăugat prin OpenWoo."
+
+#: includes/class-orders.php:151
+msgid "Tracking number is required."
+msgstr "Numărul de urmărire este obligatoriu."
+
+#: includes/class-auth.php:70
+msgid "Unsupported authentication scheme."
+msgstr "Metodă de autentificare neacceptată."
+
+#: includes/class-admin.php:116
+msgid "Webapp Session Timeout"
+msgstr "Durata maximă a sesiunii aplicației web"
+
+#: includes/class-auth.php:99
+msgid "WooCommerce API hashing is unavailable."
+msgstr "Calcularea hashurilor pentru cheile WooCommerce API nu este disponibilă."
+
+#: includes/class-products.php:12
+msgid "WooCommerce is unavailable."
+msgstr "WooCommerce nu este disponibil."
+
+#: includes/class-admin.php:230
+msgid "WooCommerce key helpers unavailable."
+msgstr "Funcțiile auxiliare pentru cheile WooCommerce nu sunt disponibile."
+
+#: includes/class-admin.php:45
+msgid "You do not have permission to access this page."
+msgstr "Nu ai permisiunea să accesezi această pagină."
+
+#: includes/class-auth.php:321
+msgid "Your WordPress account lacks permission for this action."
+msgstr "Contul tău WordPress nu are permisiunea să efectueze această acțiune."

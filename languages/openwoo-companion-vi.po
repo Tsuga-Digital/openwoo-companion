@@ -1,0 +1,285 @@
+# OpenWoo Companion translation catalog.
+# This file is distributed under the same license as OpenWoo Companion.
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenWoo Companion 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-05 00:00+0000\n"
+"PO-Revision-Date: 2026-12-05 00:00+0000\n"
+"Last-Translator: OpenWoo contributors\n"
+"Language-Team: vi\n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: includes/class-auth.php:119
+msgid "API key user no longer exists."
+msgstr "Người dùng gắn với khóa API không còn tồn tại."
+
+#: includes/class-rest-controller.php:203
+msgid "Account does not have WooCommerce management permissions."
+msgstr "Tài khoản không có quyền quản lý WooCommerce."
+
+#: includes/class-admin.php:151
+msgid "Active Webapp Sessions"
+msgstr "Phiên ứng dụng web đang hoạt động"
+
+#: includes/class-admin.php:201
+msgid "All OpenWoo sessions have been revoked."
+msgstr "Đã thu hồi tất cả phiên OpenWoo."
+
+#: includes/class-admin.php:101
+msgid "Allowed Webapp Origins (CORS)"
+msgstr "Nguồn ứng dụng web được phép (CORS)"
+
+#: includes/class-auth.php:143
+msgid "Application passwords are not available."
+msgstr "Không thể dùng mật khẩu ứng dụng."
+
+#: includes/class-auth.php:51
+msgid "Authentication required."
+msgstr "Cần xác thực."
+
+#. translators: %s: OpenWoo REST API path.
+#: includes/class-admin.php:58
+#, php-format
+msgid "Connect OpenWoo clients through %s with WooCommerce REST API keys or WordPress Application Passwords."
+msgstr "Kết nối các ứng dụng OpenWoo qua %s bằng khóa WooCommerce REST API hoặc mật khẩu ứng dụng WordPress."
+
+#: includes/class-admin.php:88
+msgid "Copy JSON"
+msgstr "Sao chép JSON"
+
+#: includes/class-admin.php:85 includes/class-admin.php:86
+msgid "Copy pairing JSON"
+msgstr "Sao chép JSON ghép nối"
+
+#: includes/class-orders.php:241
+msgid "Could not save order note."
+msgstr "Không thể lưu ghi chú đơn hàng."
+
+#. translators: %s: WordPress account login.
+#: includes/class-admin.php:66
+#, php-format
+msgid "Create a WooCommerce REST API key for your WordPress account (%s). The consumer secret is shown only once."
+msgstr "Tạo khóa WooCommerce REST API cho tài khoản WordPress của bạn (%s). Khóa bí mật chỉ hiển thị một lần."
+
+#: includes/class-customers.php:51
+msgid "Customer not found."
+msgstr "Không tìm thấy khách hàng."
+
+#: includes/class-dashboard.php:33
+msgid "Date range cannot exceed 366 days."
+msgstr "Khoảng thời gian không được vượt quá 366 ngày."
+
+#: includes/class-admin.php:141
+msgid "Do not change automatically"
+msgstr "Không tự động thay đổi"
+
+#. translators: 1: HTTPS origin example, 2: local origin example, 3: wildcard.
+#: includes/class-admin.php:107
+#, php-format
+msgid "Enter one origin per line, such as %1$s or %2$s. Avoid %3$s in production."
+msgstr "Nhập mỗi nguồn một dòng, ví dụ %1$s hoặc %2$s. Tránh dùng %3$s trong môi trường chính thức."
+
+#: includes/class-admin.php:250
+msgid "Failed to create WooCommerce API key."
+msgstr "Không thể tạo khóa API WooCommerce."
+
+#: includes/class-admin.php:76
+msgid "Generate pairing QR"
+msgstr "Tạo mã QR ghép nối"
+
+#: includes/class-rest-controller.php:176
+msgid "HTTPS is required to create a session."
+msgstr "Cần dùng HTTPS để tạo phiên."
+
+#: includes/class-dashboard.php:29
+msgid "Invalid after/before date range."
+msgstr "Khoảng thời gian bắt đầu và kết thúc không hợp lệ."
+
+#: includes/class-auth.php:64
+msgid "Invalid authentication header."
+msgstr "Tiêu đề xác thực không hợp lệ."
+
+#: includes/class-auth.php:85 includes/class-auth.php:114
+#: includes/class-auth.php:148
+msgid "Invalid credentials."
+msgstr "Thông tin xác thực không hợp lệ."
+
+#: includes/class-auth.php:160 includes/class-auth.php:173
+msgid "Invalid or expired session."
+msgstr "Phiên không hợp lệ hoặc đã hết hạn."
+
+#: includes/class-orders.php:130
+msgid "Invalid order status."
+msgstr "Trạng thái đơn hàng không hợp lệ."
+
+#: includes/class-products.php:118
+msgid "Invalid variation ID."
+msgstr "Mã biến thể không hợp lệ."
+
+#: includes/class-admin.php:67
+msgid "Manage WooCommerce API keys"
+msgstr "Quản lý khóa API WooCommerce"
+
+#: includes/class-admin.php:189
+msgid "New WooCommerce REST API key generated."
+msgstr "Đã tạo khóa WooCommerce REST API mới."
+
+#: includes/class-orders.php:236
+msgid "Note content cannot be empty."
+msgstr "Nội dung ghi chú không được để trống."
+
+#: includes/class-admin.php:81
+msgid "Open OpenWoo and choose Scan QR Code."
+msgstr "Mở OpenWoo và chọn «Quét mã QR»."
+
+#. Author of the plugin
+#: openwoo-companion.php:6
+msgid "OpenWoo"
+msgstr "OpenWoo"
+
+#. Plugin Name of the plugin
+#: openwoo-companion.php:3 includes/class-admin.php:19
+#: includes/class-admin.php:20 includes/class-admin.php:55
+msgid "OpenWoo Companion"
+msgstr "OpenWoo Companion"
+
+#: openwoo-companion.php:96
+msgid "OpenWoo Companion requires WooCommerce to be installed and active."
+msgstr "OpenWoo Companion yêu cầu cài đặt và kích hoạt WooCommerce."
+
+#: includes/class-admin.php:82
+msgid "OpenWoo store pairing QR code"
+msgstr "Mã QR ghép nối cửa hàng với OpenWoo"
+
+#: includes/class-admin.php:138
+msgid "Order Status After Tracking Scan"
+msgstr "Trạng thái đơn hàng sau khi quét mã vận đơn"
+
+#: includes/class-orders.php:103 includes/class-orders.php:114
+#: includes/class-orders.php:146 includes/class-orders.php:197
+#: includes/class-orders.php:231
+msgid "Order not found."
+msgstr "Không tìm thấy đơn hàng."
+
+#: includes/class-admin.php:63
+msgid "Pair a phone or web app"
+msgstr "Ghép nối điện thoại hoặc ứng dụng web"
+
+#: includes/class-admin.php:89
+msgid "Pairing JSON copied."
+msgstr "Đã sao chép JSON ghép nối."
+
+#: includes/class-admin.php:71
+msgid "Permissions:"
+msgstr "Quyền:"
+
+#: includes/class-products.php:61 includes/class-products.php:70
+msgid "Product not found."
+msgstr "Không tìm thấy sản phẩm."
+
+#: includes/class-admin.php:74
+msgid "Read Only"
+msgstr "Chỉ đọc"
+
+#: includes/class-admin.php:73
+msgid "Read/Write (Orders, Tracking, Products, Customers)"
+msgstr "Đọc/ghi (đơn hàng, theo dõi vận chuyển, sản phẩm, khách hàng)"
+
+#: includes/class-admin.php:160
+msgid "Revoke All Sessions"
+msgstr "Thu hồi tất cả phiên"
+
+#: includes/class-admin.php:158
+msgid "Save Settings"
+msgstr "Lưu cài đặt"
+
+#. Description of the plugin
+#: openwoo-companion.php:4
+msgid "Secure REST API companion plugin for OpenWoo web, PWA, and iOS clients (dashboard, orders, ShipStation tracking, notes, products, customers, and pairing)."
+msgstr "Plugin REST API bảo mật cho các ứng dụng OpenWoo trên web, PWA và iOS (bảng điều khiển, đơn hàng, theo dõi qua ShipStation, ghi chú, sản phẩm, khách hàng và ghép nối)."
+
+#: includes/class-admin.php:96
+msgid "Security & Workflow Settings"
+msgstr "Cài đặt bảo mật và quy trình"
+
+#: includes/class-auth.php:180
+msgid "Session expired. Please sign in again."
+msgstr "Phiên đã hết hạn. Vui lòng đăng nhập lại."
+
+#: includes/class-auth.php:187
+msgid "Session user no longer exists."
+msgstr "Người dùng của phiên này không còn tồn tại."
+
+#: includes/class-admin.php:222
+msgid "Settings saved."
+msgstr "Đã lưu cài đặt."
+
+#: includes/class-admin.php:166
+msgid "Sign out all active OpenWoo webapp sessions?"
+msgstr "Đăng xuất tất cả phiên ứng dụng web OpenWoo đang hoạt động?"
+
+#: includes/class-orders.php:183
+msgid "Status updated automatically after tracking assignment."
+msgstr "Đã tự động cập nhật trạng thái sau khi gán mã vận đơn."
+
+#: includes/class-orders.php:134
+msgid "Status updated via OpenWoo."
+msgstr "Đã cập nhật trạng thái qua OpenWoo."
+
+#: includes/class-auth.php:313
+msgid "This credential does not have read permission."
+msgstr "Thông tin xác thực này không có quyền đọc."
+
+#: includes/class-auth.php:312
+msgid "This credential does not have write permission."
+msgstr "Thông tin xác thực này không có quyền ghi."
+
+#: includes/class-admin.php:83
+msgid "This payload grants the same access as your API key and will only be shown once."
+msgstr "Dữ liệu này cấp quyền truy cập tương đương khóa API của bạn và chỉ hiển thị một lần."
+
+#: includes/class-auth.php:368
+msgid "Too many requests. Please wait before retrying."
+msgstr "Quá nhiều yêu cầu. Vui lòng đợi trước khi thử lại."
+
+#. translators: 1: Shipment tracking number, 2: carrier identifier.
+#: includes/class-orders.php:166
+#, php-format
+msgid "Tracking %1$s (%2$s) added via OpenWoo."
+msgstr "Đã thêm mã vận đơn %1$s (%2$s) qua OpenWoo."
+
+#: includes/class-orders.php:151
+msgid "Tracking number is required."
+msgstr "Cần nhập mã vận đơn."
+
+#: includes/class-auth.php:70
+msgid "Unsupported authentication scheme."
+msgstr "Phương thức xác thực không được hỗ trợ."
+
+#: includes/class-admin.php:116
+msgid "Webapp Session Timeout"
+msgstr "Thời hạn phiên ứng dụng web"
+
+#: includes/class-auth.php:99
+msgid "WooCommerce API hashing is unavailable."
+msgstr "Tính năng băm khóa API WooCommerce không khả dụng."
+
+#: includes/class-products.php:12
+msgid "WooCommerce is unavailable."
+msgstr "WooCommerce không khả dụng."
+
+#: includes/class-admin.php:230
+msgid "WooCommerce key helpers unavailable."
+msgstr "Các hàm hỗ trợ tạo khóa WooCommerce không khả dụng."
+
+#: includes/class-admin.php:45
+msgid "You do not have permission to access this page."
+msgstr "Bạn không có quyền truy cập trang này."
+
+#: includes/class-auth.php:321
+msgid "Your WordPress account lacks permission for this action."
+msgstr "Tài khoản WordPress của bạn không có quyền thực hiện thao tác này."

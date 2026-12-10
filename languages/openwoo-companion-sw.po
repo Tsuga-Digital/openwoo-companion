@@ -1,0 +1,285 @@
+# OpenWoo Companion translation catalog.
+# This file is distributed under the same license as OpenWoo Companion.
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenWoo Companion 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-05 00:00+0000\n"
+"PO-Revision-Date: 2026-12-05 00:00+0000\n"
+"Last-Translator: OpenWoo contributors\n"
+"Language-Team: Swahili\n"
+"Language: sw\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: includes/class-auth.php:119
+msgid "API key user no longer exists."
+msgstr "Akaunti iliyounganishwa na ufunguo wa API haipo tena."
+
+#: includes/class-rest-controller.php:203
+msgid "Account does not have WooCommerce management permissions."
+msgstr "Akaunti hii haina ruhusa ya kusimamia WooCommerce."
+
+#: includes/class-admin.php:151
+msgid "Active Webapp Sessions"
+msgstr "Vipindi Vinavyoendelea vya Programu ya Wavuti"
+
+#: includes/class-admin.php:201
+msgid "All OpenWoo sessions have been revoked."
+msgstr "Vipindi vyote vya OpenWoo vimebatilishwa."
+
+#: includes/class-admin.php:101
+msgid "Allowed Webapp Origins (CORS)"
+msgstr "Asili Zinazoruhusiwa za Programu ya Wavuti (CORS)"
+
+#: includes/class-auth.php:143
+msgid "Application passwords are not available."
+msgstr "Nywila za programu hazipatikani."
+
+#: includes/class-auth.php:51
+msgid "Authentication required."
+msgstr "Uthibitishaji unahitajika."
+
+#. translators: %s: OpenWoo REST API path.
+#: includes/class-admin.php:58
+#, php-format
+msgid "Connect OpenWoo clients through %s with WooCommerce REST API keys or WordPress Application Passwords."
+msgstr "Unganisha programu za OpenWoo kupitia %s kwa kutumia funguo za REST API za WooCommerce au Nywila za Programu za WordPress."
+
+#: includes/class-admin.php:88
+msgid "Copy JSON"
+msgstr "Nakili JSON"
+
+#: includes/class-admin.php:85 includes/class-admin.php:86
+msgid "Copy pairing JSON"
+msgstr "Nakili JSON ya kuunganisha"
+
+#: includes/class-orders.php:241
+msgid "Could not save order note."
+msgstr "Dokezo la agizo halikuweza kuhifadhiwa."
+
+#. translators: %s: WordPress account login.
+#: includes/class-admin.php:66
+#, php-format
+msgid "Create a WooCommerce REST API key for your WordPress account (%s). The consumer secret is shown only once."
+msgstr "Unda ufunguo wa REST API wa WooCommerce kwa akaunti yako ya WordPress (%s). Msimbo siri wa ufunguo utaonyeshwa mara moja tu."
+
+#: includes/class-customers.php:51
+msgid "Customer not found."
+msgstr "Mteja hakupatikana."
+
+#: includes/class-dashboard.php:33
+msgid "Date range cannot exceed 366 days."
+msgstr "Kipindi cha tarehe hakiwezi kuzidi siku 366."
+
+#: includes/class-admin.php:141
+msgid "Do not change automatically"
+msgstr "Usibadilishe kiotomatiki"
+
+#. translators: 1: HTTPS origin example, 2: local origin example, 3: wildcard.
+#: includes/class-admin.php:107
+#, php-format
+msgid "Enter one origin per line, such as %1$s or %2$s. Avoid %3$s in production."
+msgstr "Weka asili moja kwa kila mstari, kama vile %1$s au %2$s. Epuka kutumia %3$s kwenye tovuti ya moja kwa moja."
+
+#: includes/class-admin.php:250
+msgid "Failed to create WooCommerce API key."
+msgstr "Imeshindwa kuunda ufunguo wa REST API wa WooCommerce."
+
+#: includes/class-admin.php:76
+msgid "Generate pairing QR"
+msgstr "Unda msimbo wa QR wa kuunganisha"
+
+#: includes/class-rest-controller.php:176
+msgid "HTTPS is required to create a session."
+msgstr "HTTPS inahitajika ili kuanzisha kipindi."
+
+#: includes/class-dashboard.php:29
+msgid "Invalid after/before date range."
+msgstr "Kipindi kati ya tarehe za mwanzo na mwisho si halali."
+
+#: includes/class-auth.php:64
+msgid "Invalid authentication header."
+msgstr "Kijajuu cha uthibitishaji si halali."
+
+#: includes/class-auth.php:85 includes/class-auth.php:114
+#: includes/class-auth.php:148
+msgid "Invalid credentials."
+msgstr "Taarifa za uthibitishaji si halali."
+
+#: includes/class-auth.php:160 includes/class-auth.php:173
+msgid "Invalid or expired session."
+msgstr "Kipindi si halali au muda wake umeisha."
+
+#: includes/class-orders.php:130
+msgid "Invalid order status."
+msgstr "Hali ya agizo si halali."
+
+#: includes/class-products.php:118
+msgid "Invalid variation ID."
+msgstr "Kitambulisho cha toleo la bidhaa si halali."
+
+#: includes/class-admin.php:67
+msgid "Manage WooCommerce API keys"
+msgstr "Dhibiti funguo za API za WooCommerce"
+
+#: includes/class-admin.php:189
+msgid "New WooCommerce REST API key generated."
+msgstr "Ufunguo mpya wa REST API wa WooCommerce umeundwa."
+
+#: includes/class-orders.php:236
+msgid "Note content cannot be empty."
+msgstr "Dokezo haliwezi kuwa tupu."
+
+#: includes/class-admin.php:81
+msgid "Open OpenWoo and choose Scan QR Code."
+msgstr "Fungua OpenWoo kisha uchague Changanua Msimbo wa QR."
+
+#. Author of the plugin
+#: openwoo-companion.php:6
+msgid "OpenWoo"
+msgstr "OpenWoo"
+
+#. Plugin Name of the plugin
+#: openwoo-companion.php:3 includes/class-admin.php:19
+#: includes/class-admin.php:20 includes/class-admin.php:55
+msgid "OpenWoo Companion"
+msgstr "OpenWoo Companion"
+
+#: openwoo-companion.php:96
+msgid "OpenWoo Companion requires WooCommerce to be installed and active."
+msgstr "OpenWoo Companion inahitaji WooCommerce isakinishwe na iwe imewashwa."
+
+#: includes/class-admin.php:82
+msgid "OpenWoo store pairing QR code"
+msgstr "Msimbo wa QR wa kuunganisha duka na OpenWoo"
+
+#: includes/class-admin.php:138
+msgid "Order Status After Tracking Scan"
+msgstr "Hali ya Agizo Baada ya Kuchanganua Msimbo wa Ufuatiliaji"
+
+#: includes/class-orders.php:103 includes/class-orders.php:114
+#: includes/class-orders.php:146 includes/class-orders.php:197
+#: includes/class-orders.php:231
+msgid "Order not found."
+msgstr "Agizo halikupatikana."
+
+#: includes/class-admin.php:63
+msgid "Pair a phone or web app"
+msgstr "Unganisha simu au programu ya wavuti"
+
+#: includes/class-admin.php:89
+msgid "Pairing JSON copied."
+msgstr "JSON ya kuunganisha imenakiliwa."
+
+#: includes/class-admin.php:71
+msgid "Permissions:"
+msgstr "Ruhusa:"
+
+#: includes/class-products.php:61 includes/class-products.php:70
+msgid "Product not found."
+msgstr "Bidhaa haikupatikana."
+
+#: includes/class-admin.php:74
+msgid "Read Only"
+msgstr "Kusoma Pekee"
+
+#: includes/class-admin.php:73
+msgid "Read/Write (Orders, Tracking, Products, Customers)"
+msgstr "Kusoma/Kuandika (Maagizo, Ufuatiliaji, Bidhaa, Wateja)"
+
+#: includes/class-admin.php:160
+msgid "Revoke All Sessions"
+msgstr "Batilisha Vipindi Vyote"
+
+#: includes/class-admin.php:158
+msgid "Save Settings"
+msgstr "Hifadhi Mipangilio"
+
+#. Description of the plugin
+#: openwoo-companion.php:4
+msgid "Secure REST API companion plugin for OpenWoo web, PWA, and iOS clients (dashboard, orders, ShipStation tracking, notes, products, customers, and pairing)."
+msgstr "Kijalizi salama cha REST API kwa programu za OpenWoo za wavuti, PWA na iOS (dashibodi, maagizo, ufuatiliaji wa ShipStation, madokezo, bidhaa, wateja na kuunganisha vifaa)."
+
+#: includes/class-admin.php:96
+msgid "Security & Workflow Settings"
+msgstr "Mipangilio ya Usalama na Mtiririko wa Kazi"
+
+#: includes/class-auth.php:180
+msgid "Session expired. Please sign in again."
+msgstr "Muda wa kipindi umeisha. Tafadhali ingia tena."
+
+#: includes/class-auth.php:187
+msgid "Session user no longer exists."
+msgstr "Akaunti iliyounganishwa na kipindi hiki haipo tena."
+
+#: includes/class-admin.php:222
+msgid "Settings saved."
+msgstr "Mipangilio imehifadhiwa."
+
+#: includes/class-admin.php:166
+msgid "Sign out all active OpenWoo webapp sessions?"
+msgstr "Je, unataka kufunga vipindi vyote vinavyoendelea vya programu ya wavuti ya OpenWoo?"
+
+#: includes/class-orders.php:183
+msgid "Status updated automatically after tracking assignment."
+msgstr "Hali imesasishwa kiotomatiki baada ya kuweka nambari ya ufuatiliaji."
+
+#: includes/class-orders.php:134
+msgid "Status updated via OpenWoo."
+msgstr "Hali imesasishwa kupitia OpenWoo."
+
+#: includes/class-auth.php:313
+msgid "This credential does not have read permission."
+msgstr "Taarifa hizi za uthibitishaji hazitoi ruhusa ya kusoma."
+
+#: includes/class-auth.php:312
+msgid "This credential does not have write permission."
+msgstr "Taarifa hizi za uthibitishaji hazitoi ruhusa ya kuandika."
+
+#: includes/class-admin.php:83
+msgid "This payload grants the same access as your API key and will only be shown once."
+msgstr "Data hii inatoa ufikiaji sawa na ufunguo wako wa API na itaonyeshwa mara moja tu."
+
+#: includes/class-auth.php:368
+msgid "Too many requests. Please wait before retrying."
+msgstr "Maombi mengi mno. Subiri kabla ya kujaribu tena."
+
+#. translators: 1: Shipment tracking number, 2: carrier identifier.
+#: includes/class-orders.php:166
+#, php-format
+msgid "Tracking %1$s (%2$s) added via OpenWoo."
+msgstr "Taarifa za ufuatiliaji %1$s (%2$s) zimeongezwa kupitia OpenWoo."
+
+#: includes/class-orders.php:151
+msgid "Tracking number is required."
+msgstr "Nambari ya ufuatiliaji inahitajika."
+
+#: includes/class-auth.php:70
+msgid "Unsupported authentication scheme."
+msgstr "Mbinu hii ya uthibitishaji haitumiki."
+
+#: includes/class-admin.php:116
+msgid "Webapp Session Timeout"
+msgstr "Kikomo cha Muda cha Kipindi cha Programu ya Wavuti"
+
+#: includes/class-auth.php:99
+msgid "WooCommerce API hashing is unavailable."
+msgstr "Kitendaji cha kutengeneza hashi ya API ya WooCommerce hakipatikani."
+
+#: includes/class-products.php:12
+msgid "WooCommerce is unavailable."
+msgstr "WooCommerce haipatikani."
+
+#: includes/class-admin.php:230
+msgid "WooCommerce key helpers unavailable."
+msgstr "Vitendaji vya funguo vya WooCommerce havipatikani."
+
+#: includes/class-admin.php:45
+msgid "You do not have permission to access this page."
+msgstr "Huna ruhusa ya kufikia ukurasa huu."
+
+#: includes/class-auth.php:321
+msgid "Your WordPress account lacks permission for this action."
+msgstr "Akaunti yako ya WordPress haina ruhusa ya kufanya kitendo hiki."
